@@ -1,0 +1,153 @@
+{
+  "devices": [
+    {
+      "id": "M0",
+      "mode": "mix",
+      "inputs": [
+        "D",
+        "I"
+      ]
+    },
+    {
+      "id": "M1",
+      "mode": "split",
+      "inputs": [
+        "D",
+        "I"
+      ]
+    },
+    {
+      "id": "M2",
+      "mode": "split",
+      "inputs": [
+        "R"
+      ]
+    }
+  ],
+  "grants": [
+    {
+      "source": "D",
+      "modes": [
+        "live",
+        "caption",
+        "archive"
+      ],
+      "effective": 0
+    },
+    {
+      "source": "I",
+      "modes": [
+        "live",
+        "caption",
+        "archive"
+      ],
+      "effective": 0
+    },
+    {
+      "source": "I",
+      "modes": [
+        "live",
+        "caption"
+      ],
+      "effective": 127
+    },
+    {
+      "source": "R",
+      "modes": [
+        "live",
+        "caption",
+        "archive"
+      ],
+      "effective": 0
+    }
+  ],
+  "captureMix": [
+    {
+      "box": "M0",
+      "boot": "v9",
+      "wire": "mix",
+      "inputs": [
+        "D",
+        "I"
+      ],
+      "range": [
+        0,
+        186
+      ]
+    },
+    {
+      "box": "M1",
+      "boot": "b4",
+      "wire": "D",
+      "inputs": [
+        "D"
+      ],
+      "range": [
+        170,
+        410
+      ]
+    }
+  ],
+  "clockAnchor": [
+    {
+      "source": "D",
+      "boot": "b4",
+      "ssrc": 17,
+      "sample": 800,
+      "lo": 125,
+      "hi": 129
+    },
+    {
+      "source": "D",
+      "boot": "b5",
+      "ssrc": 17,
+      "sample": 0,
+      "lo": 183,
+      "hi": 192
+    }
+  ],
+  "hardware": [
+    {
+      "source": "I",
+      "at": 133,
+      "observed": "indicator",
+      "muted": true
+    },
+    {
+      "source": "I",
+      "at": 150,
+      "observed": "actual",
+      "muted": true
+    },
+    {
+      "box": "M1",
+      "source": "D",
+      "at": 171,
+      "observed": "actual",
+      "split": true
+    }
+  ],
+  "sealed": [
+    {
+      "id": "prior",
+      "range": [
+        60,
+        100
+      ],
+      "viewer": "short-room",
+      "mode": "archive"
+    }
+  ],
+  "rtp": [
+    {
+      "boot": "b4",
+      "source": "D",
+      "hex": "80600017000003200000001100010004fffc0002"
+    },
+    {
+      "boot": "b5",
+      "source": "D",
+      "hex": "8060001700000000000000110005fffa00070009"
+    }
+  ]
+}
