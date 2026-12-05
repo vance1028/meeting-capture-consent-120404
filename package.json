@@ -7,8 +7,9 @@
     "node": ">=22.14.0 <23"
   },
   "scripts": {
-    "build": "node --check scripts/inspect.mjs",
+    "build": "node --check scripts/inspect.mjs && node --check scripts/run-bench.mjs",
     "inspect": "node scripts/inspect.mjs",
+    "bench": "node scripts/run-bench.mjs",
     "test": "node --test"
   }
 }

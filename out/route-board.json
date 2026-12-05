@@ -1,0 +1,55 @@
+[
+  {
+    "source": "D",
+    "live": true,
+    "caption": true,
+    "archive": true,
+    "provenance": "independent",
+    "inputs": null,
+    "circuitMuted": false,
+    "indicatorMuted": false,
+    "gateOpen": true,
+    "missing": []
+  },
+  {
+    "source": "I",
+    "live": true,
+    "caption": true,
+    "archive": false,
+    "provenance": "independent",
+    "inputs": null,
+    "circuitMuted": true,
+    "indicatorMuted": true,
+    "gateOpen": true,
+    "missing": []
+  },
+  {
+    "source": "R",
+    "live": true,
+    "caption": true,
+    "archive": true,
+    "provenance": "independent",
+    "inputs": null,
+    "circuitMuted": false,
+    "indicatorMuted": false,
+    "gateOpen": true,
+    "missing": []
+  },
+  {
+    "source": "M0mix",
+    "live": false,
+    "caption": false,
+    "archive": false,
+    "provenance": "mix",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "circuitMuted": false,
+    "indicatorMuted": false,
+    "gateOpen": false,
+    "missing": [
+      "RECEIPT(实体按键/分轨/就绪回执)"
+    ]
+  }
+]

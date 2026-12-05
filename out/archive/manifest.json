@@ -1,0 +1,9362 @@
+[
+  {
+    "id": 1,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 10,
+    "rtpSeq": 10,
+    "rangeMs": [
+      54,
+      56
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0001-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        54,
+        56
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 65
+    }
+  },
+  {
+    "id": 2,
+    "recordId": "R1",
+    "trackKey": "I|i1|12",
+    "source": "I",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "i1",
+    "seq": 10,
+    "rtpSeq": 10,
+    "rangeMs": [
+      54,
+      56
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0002-R1-I.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "I"
+      ],
+      "rangeMs": [
+        54,
+        56
+      ],
+      "consentSnapshot": {
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "I|i1|12",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 65
+    }
+  },
+  {
+    "id": 3,
+    "recordId": "R1",
+    "trackKey": "M0mix|v9|21",
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "boot": "v9",
+    "seq": 10,
+    "rtpSeq": null,
+    "rangeMs": [
+      54,
+      56
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0003-R1-M0mix.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "mix",
+      "sources": [
+        "D",
+        "I"
+      ],
+      "rangeMs": [
+        54,
+        56
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ],
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        },
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "M0mix|v9|21",
+        "ready": false,
+        "receipts": 0
+      },
+      "mixScope": "inseparable; 无法逐样点确认独立来源",
+      "decidedAt": 65
+    }
+  },
+  {
+    "id": 4,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 10,
+    "rtpSeq": 10,
+    "rangeMs": [
+      54,
+      56
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0004-R1-R.pcm",
+    "sha256": "4535bf0a56c6ede73058d1844eeb2df01c85346d6a4e7c71190b614e57a056d1",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        54,
+        56
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 65
+    }
+  },
+  {
+    "id": 5,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 11,
+    "rtpSeq": 11,
+    "rangeMs": [
+      59,
+      61
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0005-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        59,
+        61
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 70
+    }
+  },
+  {
+    "id": 6,
+    "recordId": "R1",
+    "trackKey": "I|i1|12",
+    "source": "I",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "i1",
+    "seq": 11,
+    "rtpSeq": 11,
+    "rangeMs": [
+      59,
+      61
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0006-R1-I.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "I"
+      ],
+      "rangeMs": [
+        59,
+        61
+      ],
+      "consentSnapshot": {
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "I|i1|12",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 70
+    }
+  },
+  {
+    "id": 7,
+    "recordId": "R1",
+    "trackKey": "M0mix|v9|21",
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "boot": "v9",
+    "seq": 11,
+    "rtpSeq": null,
+    "rangeMs": [
+      59,
+      61
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0007-R1-M0mix.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "mix",
+      "sources": [
+        "D",
+        "I"
+      ],
+      "rangeMs": [
+        59,
+        61
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ],
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        },
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "M0mix|v9|21",
+        "ready": false,
+        "receipts": 0
+      },
+      "mixScope": "inseparable; 无法逐样点确认独立来源",
+      "decidedAt": 70
+    }
+  },
+  {
+    "id": 8,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 11,
+    "rtpSeq": 11,
+    "rangeMs": [
+      59,
+      61
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0008-R1-R.pcm",
+    "sha256": "f1b8e7a38d855a7bd04da6b2a6086bd7bad93dd19466b1674cb80eddb6b6524c",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        59,
+        61
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 70
+    }
+  },
+  {
+    "id": 9,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 12,
+    "rtpSeq": 12,
+    "rangeMs": [
+      64,
+      66
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0009-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        64,
+        66
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 75
+    }
+  },
+  {
+    "id": 10,
+    "recordId": "R1",
+    "trackKey": "I|i1|12",
+    "source": "I",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "i1",
+    "seq": 12,
+    "rtpSeq": 12,
+    "rangeMs": [
+      64,
+      66
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0010-R1-I.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "I"
+      ],
+      "rangeMs": [
+        64,
+        66
+      ],
+      "consentSnapshot": {
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "I|i1|12",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 75
+    }
+  },
+  {
+    "id": 11,
+    "recordId": "R1",
+    "trackKey": "M0mix|v9|21",
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "boot": "v9",
+    "seq": 12,
+    "rtpSeq": null,
+    "rangeMs": [
+      64,
+      66
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0011-R1-M0mix.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "mix",
+      "sources": [
+        "D",
+        "I"
+      ],
+      "rangeMs": [
+        64,
+        66
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ],
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        },
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "M0mix|v9|21",
+        "ready": false,
+        "receipts": 0
+      },
+      "mixScope": "inseparable; 无法逐样点确认独立来源",
+      "decidedAt": 75
+    }
+  },
+  {
+    "id": 12,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 12,
+    "rtpSeq": 12,
+    "rangeMs": [
+      64,
+      66
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0012-R1-R.pcm",
+    "sha256": "28d439f45b41128addc6f4de5d848ba572dc52a48ce3e5af992556bcb8428ffd",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        64,
+        66
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 75
+    }
+  },
+  {
+    "id": 13,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 13,
+    "rtpSeq": 13,
+    "rangeMs": [
+      69,
+      71
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0013-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        69,
+        71
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 80
+    }
+  },
+  {
+    "id": 14,
+    "recordId": "R1",
+    "trackKey": "I|i1|12",
+    "source": "I",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "i1",
+    "seq": 13,
+    "rtpSeq": 13,
+    "rangeMs": [
+      69,
+      71
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0014-R1-I.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "I"
+      ],
+      "rangeMs": [
+        69,
+        71
+      ],
+      "consentSnapshot": {
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "I|i1|12",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 80
+    }
+  },
+  {
+    "id": 15,
+    "recordId": "R1",
+    "trackKey": "M0mix|v9|21",
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "boot": "v9",
+    "seq": 13,
+    "rtpSeq": null,
+    "rangeMs": [
+      69,
+      71
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0015-R1-M0mix.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "mix",
+      "sources": [
+        "D",
+        "I"
+      ],
+      "rangeMs": [
+        69,
+        71
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ],
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        },
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "M0mix|v9|21",
+        "ready": false,
+        "receipts": 0
+      },
+      "mixScope": "inseparable; 无法逐样点确认独立来源",
+      "decidedAt": 80
+    }
+  },
+  {
+    "id": 16,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 13,
+    "rtpSeq": 13,
+    "rangeMs": [
+      69,
+      71
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0016-R1-R.pcm",
+    "sha256": "084ea22970c9c07048665e6c64866dc38e0ba4774a6fe9b4c94d6e5a50a3341e",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        69,
+        71
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 80
+    }
+  },
+  {
+    "id": 17,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 14,
+    "rtpSeq": 14,
+    "rangeMs": [
+      74,
+      76
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0017-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        74,
+        76
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 85
+    }
+  },
+  {
+    "id": 18,
+    "recordId": "R1",
+    "trackKey": "I|i1|12",
+    "source": "I",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "i1",
+    "seq": 14,
+    "rtpSeq": 14,
+    "rangeMs": [
+      74,
+      76
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0018-R1-I.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "I"
+      ],
+      "rangeMs": [
+        74,
+        76
+      ],
+      "consentSnapshot": {
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "I|i1|12",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 85
+    }
+  },
+  {
+    "id": 19,
+    "recordId": "R1",
+    "trackKey": "M0mix|v9|21",
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "boot": "v9",
+    "seq": 14,
+    "rtpSeq": null,
+    "rangeMs": [
+      74,
+      76
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0019-R1-M0mix.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "mix",
+      "sources": [
+        "D",
+        "I"
+      ],
+      "rangeMs": [
+        74,
+        76
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ],
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        },
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "M0mix|v9|21",
+        "ready": false,
+        "receipts": 0
+      },
+      "mixScope": "inseparable; 无法逐样点确认独立来源",
+      "decidedAt": 85
+    }
+  },
+  {
+    "id": 20,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 14,
+    "rtpSeq": 14,
+    "rangeMs": [
+      74,
+      76
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0020-R1-R.pcm",
+    "sha256": "f718674b34c7c008328d82b1a07c6028da7794723a31b7058c2fbf2d0a0f237c",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        74,
+        76
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 85
+    }
+  },
+  {
+    "id": 21,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 15,
+    "rtpSeq": 15,
+    "rangeMs": [
+      79,
+      81
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0021-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        79,
+        81
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 90
+    }
+  },
+  {
+    "id": 22,
+    "recordId": "R1",
+    "trackKey": "I|i1|12",
+    "source": "I",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "i1",
+    "seq": 15,
+    "rtpSeq": 15,
+    "rangeMs": [
+      79,
+      81
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0022-R1-I.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "I"
+      ],
+      "rangeMs": [
+        79,
+        81
+      ],
+      "consentSnapshot": {
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "I|i1|12",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 90
+    }
+  },
+  {
+    "id": 23,
+    "recordId": "R1",
+    "trackKey": "M0mix|v9|21",
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "boot": "v9",
+    "seq": 15,
+    "rtpSeq": null,
+    "rangeMs": [
+      79,
+      81
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0023-R1-M0mix.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "mix",
+      "sources": [
+        "D",
+        "I"
+      ],
+      "rangeMs": [
+        79,
+        81
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ],
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        },
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "M0mix|v9|21",
+        "ready": false,
+        "receipts": 0
+      },
+      "mixScope": "inseparable; 无法逐样点确认独立来源",
+      "decidedAt": 90
+    }
+  },
+  {
+    "id": 24,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 15,
+    "rtpSeq": 15,
+    "rangeMs": [
+      79,
+      81
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0024-R1-R.pcm",
+    "sha256": "18c13358994fad3359ba889fae695843d44f8c91b2726c421d51211f84e17b7b",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        79,
+        81
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 90
+    }
+  },
+  {
+    "id": 25,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 16,
+    "rtpSeq": 16,
+    "rangeMs": [
+      84,
+      86
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0025-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        84,
+        86
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 95
+    }
+  },
+  {
+    "id": 26,
+    "recordId": "R1",
+    "trackKey": "I|i1|12",
+    "source": "I",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "i1",
+    "seq": 16,
+    "rtpSeq": 16,
+    "rangeMs": [
+      84,
+      86
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0026-R1-I.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "I"
+      ],
+      "rangeMs": [
+        84,
+        86
+      ],
+      "consentSnapshot": {
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "I|i1|12",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 95
+    }
+  },
+  {
+    "id": 27,
+    "recordId": "R1",
+    "trackKey": "M0mix|v9|21",
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "boot": "v9",
+    "seq": 16,
+    "rtpSeq": null,
+    "rangeMs": [
+      84,
+      86
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0027-R1-M0mix.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "mix",
+      "sources": [
+        "D",
+        "I"
+      ],
+      "rangeMs": [
+        84,
+        86
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ],
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        },
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "M0mix|v9|21",
+        "ready": false,
+        "receipts": 0
+      },
+      "mixScope": "inseparable; 无法逐样点确认独立来源",
+      "decidedAt": 95
+    }
+  },
+  {
+    "id": 28,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 16,
+    "rtpSeq": 16,
+    "rangeMs": [
+      84,
+      86
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0028-R1-R.pcm",
+    "sha256": "f2ec4a092ba877fe750808c1cb30f467b86c4542acdecc5653080fdcf5bddd01",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        84,
+        86
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 95
+    }
+  },
+  {
+    "id": 29,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 17,
+    "rtpSeq": 17,
+    "rangeMs": [
+      89,
+      91
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0029-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        89,
+        91
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 100
+    }
+  },
+  {
+    "id": 30,
+    "recordId": "R1",
+    "trackKey": "I|i1|12",
+    "source": "I",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "i1",
+    "seq": 17,
+    "rtpSeq": 17,
+    "rangeMs": [
+      89,
+      91
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0030-R1-I.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "I"
+      ],
+      "rangeMs": [
+        89,
+        91
+      ],
+      "consentSnapshot": {
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "I|i1|12",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 100
+    }
+  },
+  {
+    "id": 31,
+    "recordId": "R1",
+    "trackKey": "M0mix|v9|21",
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "boot": "v9",
+    "seq": 17,
+    "rtpSeq": null,
+    "rangeMs": [
+      89,
+      91
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0031-R1-M0mix.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "mix",
+      "sources": [
+        "D",
+        "I"
+      ],
+      "rangeMs": [
+        89,
+        91
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ],
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        },
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "M0mix|v9|21",
+        "ready": false,
+        "receipts": 0
+      },
+      "mixScope": "inseparable; 无法逐样点确认独立来源",
+      "decidedAt": 100
+    }
+  },
+  {
+    "id": 32,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 17,
+    "rtpSeq": 17,
+    "rangeMs": [
+      89,
+      91
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0032-R1-R.pcm",
+    "sha256": "c3691784461b40859bbe023ed051cbf6b6719f6f58c9f4e7c72221799a752960",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        89,
+        91
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 100
+    }
+  },
+  {
+    "id": 33,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 18,
+    "rtpSeq": 18,
+    "rangeMs": [
+      94,
+      96
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0033-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        94,
+        96
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 105
+    }
+  },
+  {
+    "id": 34,
+    "recordId": "R1",
+    "trackKey": "I|i1|12",
+    "source": "I",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "i1",
+    "seq": 18,
+    "rtpSeq": 18,
+    "rangeMs": [
+      94,
+      96
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0034-R1-I.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "I"
+      ],
+      "rangeMs": [
+        94,
+        96
+      ],
+      "consentSnapshot": {
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "I|i1|12",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 105
+    }
+  },
+  {
+    "id": 35,
+    "recordId": "R1",
+    "trackKey": "M0mix|v9|21",
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "boot": "v9",
+    "seq": 18,
+    "rtpSeq": null,
+    "rangeMs": [
+      94,
+      96
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0035-R1-M0mix.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "mix",
+      "sources": [
+        "D",
+        "I"
+      ],
+      "rangeMs": [
+        94,
+        96
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ],
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        },
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "M0mix|v9|21",
+        "ready": false,
+        "receipts": 0
+      },
+      "mixScope": "inseparable; 无法逐样点确认独立来源",
+      "decidedAt": 105
+    }
+  },
+  {
+    "id": 36,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 18,
+    "rtpSeq": 18,
+    "rangeMs": [
+      94,
+      96
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0036-R1-R.pcm",
+    "sha256": "e913a59100f408c78743ab4910fa3f8d508dd7c0ebddf6d112ca980d42d2bbfb",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        94,
+        96
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 105
+    }
+  },
+  {
+    "id": 37,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 19,
+    "rtpSeq": 19,
+    "rangeMs": [
+      99,
+      101
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0037-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        99,
+        101
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 110
+    }
+  },
+  {
+    "id": 38,
+    "recordId": "R1",
+    "trackKey": "I|i1|12",
+    "source": "I",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "i1",
+    "seq": 19,
+    "rtpSeq": 19,
+    "rangeMs": [
+      99,
+      101
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0038-R1-I.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "I"
+      ],
+      "rangeMs": [
+        99,
+        101
+      ],
+      "consentSnapshot": {
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "I|i1|12",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 110
+    }
+  },
+  {
+    "id": 39,
+    "recordId": "R1",
+    "trackKey": "M0mix|v9|21",
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "boot": "v9",
+    "seq": 19,
+    "rtpSeq": null,
+    "rangeMs": [
+      99,
+      101
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0039-R1-M0mix.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "mix",
+      "sources": [
+        "D",
+        "I"
+      ],
+      "rangeMs": [
+        99,
+        101
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ],
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        },
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "M0mix|v9|21",
+        "ready": false,
+        "receipts": 0
+      },
+      "mixScope": "inseparable; 无法逐样点确认独立来源",
+      "decidedAt": 110
+    }
+  },
+  {
+    "id": 40,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 19,
+    "rtpSeq": 19,
+    "rangeMs": [
+      99,
+      101
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0040-R1-R.pcm",
+    "sha256": "d0dd6a13217a9566bd1b61547a486bedb832a8eb0e44e7d2538f1ca6e889c567",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        99,
+        101
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 110
+    }
+  },
+  {
+    "id": 41,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 20,
+    "rtpSeq": 20,
+    "rangeMs": [
+      104,
+      106
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0041-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        104,
+        106
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 115
+    }
+  },
+  {
+    "id": 42,
+    "recordId": "R1",
+    "trackKey": "I|i1|12",
+    "source": "I",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "i1",
+    "seq": 20,
+    "rtpSeq": 20,
+    "rangeMs": [
+      104,
+      106
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0042-R1-I.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "I"
+      ],
+      "rangeMs": [
+        104,
+        106
+      ],
+      "consentSnapshot": {
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "I|i1|12",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 115
+    }
+  },
+  {
+    "id": 43,
+    "recordId": "R1",
+    "trackKey": "M0mix|v9|21",
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "boot": "v9",
+    "seq": 20,
+    "rtpSeq": null,
+    "rangeMs": [
+      104,
+      106
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0043-R1-M0mix.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "mix",
+      "sources": [
+        "D",
+        "I"
+      ],
+      "rangeMs": [
+        104,
+        106
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ],
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        },
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "M0mix|v9|21",
+        "ready": false,
+        "receipts": 0
+      },
+      "mixScope": "inseparable; 无法逐样点确认独立来源",
+      "decidedAt": 115
+    }
+  },
+  {
+    "id": 44,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 20,
+    "rtpSeq": 20,
+    "rangeMs": [
+      104,
+      106
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0044-R1-R.pcm",
+    "sha256": "24e71dedf3212988df44b717df1ca997da89924c23c0abd949e06101ed2d6ffd",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        104,
+        106
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 115
+    }
+  },
+  {
+    "id": 45,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 21,
+    "rtpSeq": 21,
+    "rangeMs": [
+      109,
+      111
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0045-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        109,
+        111
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 120
+    }
+  },
+  {
+    "id": 46,
+    "recordId": "R1",
+    "trackKey": "I|i1|12",
+    "source": "I",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "i1",
+    "seq": 21,
+    "rtpSeq": 21,
+    "rangeMs": [
+      109,
+      111
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0046-R1-I.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "I"
+      ],
+      "rangeMs": [
+        109,
+        111
+      ],
+      "consentSnapshot": {
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "I|i1|12",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 120
+    }
+  },
+  {
+    "id": 47,
+    "recordId": "R1",
+    "trackKey": "M0mix|v9|21",
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "boot": "v9",
+    "seq": 21,
+    "rtpSeq": null,
+    "rangeMs": [
+      109,
+      111
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0047-R1-M0mix.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "mix",
+      "sources": [
+        "D",
+        "I"
+      ],
+      "rangeMs": [
+        109,
+        111
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ],
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        },
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "M0mix|v9|21",
+        "ready": false,
+        "receipts": 0
+      },
+      "mixScope": "inseparable; 无法逐样点确认独立来源",
+      "decidedAt": 120
+    }
+  },
+  {
+    "id": 48,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 21,
+    "rtpSeq": 21,
+    "rangeMs": [
+      109,
+      111
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0048-R1-R.pcm",
+    "sha256": "93104acbaeb936dc27f92e90635fbd08a187cf40ddaa6fa3ade4484392d50904",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        109,
+        111
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 120
+    }
+  },
+  {
+    "id": 49,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 22,
+    "rtpSeq": 22,
+    "rangeMs": [
+      114,
+      116
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0049-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        114,
+        116
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 125
+    }
+  },
+  {
+    "id": 50,
+    "recordId": "R1",
+    "trackKey": "I|i1|12",
+    "source": "I",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "i1",
+    "seq": 22,
+    "rtpSeq": 22,
+    "rangeMs": [
+      114,
+      116
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0050-R1-I.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "I"
+      ],
+      "rangeMs": [
+        114,
+        116
+      ],
+      "consentSnapshot": {
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "I|i1|12",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 125
+    }
+  },
+  {
+    "id": 51,
+    "recordId": "R1",
+    "trackKey": "M0mix|v9|21",
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "boot": "v9",
+    "seq": 22,
+    "rtpSeq": null,
+    "rangeMs": [
+      114,
+      116
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0051-R1-M0mix.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "mix",
+      "sources": [
+        "D",
+        "I"
+      ],
+      "rangeMs": [
+        114,
+        116
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ],
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        },
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "M0mix|v9|21",
+        "ready": false,
+        "receipts": 0
+      },
+      "mixScope": "inseparable; 无法逐样点确认独立来源",
+      "decidedAt": 125
+    }
+  },
+  {
+    "id": 52,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 22,
+    "rtpSeq": 22,
+    "rangeMs": [
+      114,
+      116
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0052-R1-R.pcm",
+    "sha256": "84384bca2b2ea6fa9635db720566c0458f17ffd3973c497afc65745a82242ee3",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        114,
+        116
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 125
+    }
+  },
+  {
+    "id": 53,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 23,
+    "rtpSeq": 23,
+    "rangeMs": [
+      119,
+      121
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0053-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        119,
+        121
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 130
+    }
+  },
+  {
+    "id": 54,
+    "recordId": "R1",
+    "trackKey": "I|i1|12",
+    "source": "I",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "i1",
+    "seq": 23,
+    "rtpSeq": 23,
+    "rangeMs": [
+      119,
+      121
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0054-R1-I.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "I"
+      ],
+      "rangeMs": [
+        119,
+        121
+      ],
+      "consentSnapshot": {
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "I|i1|12",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 130
+    }
+  },
+  {
+    "id": 55,
+    "recordId": "R1",
+    "trackKey": "M0mix|v9|21",
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "boot": "v9",
+    "seq": 23,
+    "rtpSeq": null,
+    "rangeMs": [
+      119,
+      121
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0055-R1-M0mix.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "mix",
+      "sources": [
+        "D",
+        "I"
+      ],
+      "rangeMs": [
+        119,
+        121
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ],
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        },
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "M0mix|v9|21",
+        "ready": false,
+        "receipts": 0
+      },
+      "mixScope": "inseparable; 无法逐样点确认独立来源",
+      "decidedAt": 130
+    }
+  },
+  {
+    "id": 56,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 23,
+    "rtpSeq": 23,
+    "rangeMs": [
+      119,
+      121
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0056-R1-R.pcm",
+    "sha256": "1ada4d0038fe6e7fc002c87fa4081ae41143526d2e635299451b51b16b8e5e96",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        119,
+        121
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 130
+    }
+  },
+  {
+    "id": 57,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 24,
+    "rtpSeq": 24,
+    "rangeMs": [
+      124,
+      126
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0057-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        124,
+        126
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 135
+    }
+  },
+  {
+    "id": 58,
+    "recordId": "R1",
+    "trackKey": "I|i1|12",
+    "source": "I",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "i1",
+    "seq": 24,
+    "rtpSeq": 24,
+    "rangeMs": [
+      124,
+      126
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0058-R1-I.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "I"
+      ],
+      "rangeMs": [
+        124,
+        126
+      ],
+      "consentSnapshot": {
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "I|i1|12",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 135
+    }
+  },
+  {
+    "id": 59,
+    "recordId": "R1",
+    "trackKey": "M0mix|v9|21",
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "boot": "v9",
+    "seq": 24,
+    "rtpSeq": null,
+    "rangeMs": [
+      124,
+      126
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0059-R1-M0mix.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "mix",
+      "sources": [
+        "D",
+        "I"
+      ],
+      "rangeMs": [
+        124,
+        126
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ],
+        "I": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        },
+        {
+          "source": "I",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "M0mix|v9|21",
+        "ready": false,
+        "receipts": 0
+      },
+      "mixScope": "inseparable; 无法逐样点确认独立来源",
+      "decidedAt": 135
+    }
+  },
+  {
+    "id": 60,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 24,
+    "rtpSeq": 24,
+    "rangeMs": [
+      124,
+      126
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0060-R1-R.pcm",
+    "sha256": "9a94c1a7afb0c5f172cbc5ec87c79c93082df28cf57a92a580dcd51e38e52070",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        124,
+        126
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 135
+    }
+  },
+  {
+    "id": 61,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 25,
+    "rtpSeq": 25,
+    "rangeMs": [
+      129,
+      131
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0061-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        129,
+        131
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 140
+    }
+  },
+  {
+    "id": 62,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 25,
+    "rtpSeq": 25,
+    "rangeMs": [
+      129,
+      131
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0062-R1-R.pcm",
+    "sha256": "bc9e84b4666d43e95000a6f6f41742aba0f614d8501f245980eef3bcbe2ce9d2",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        129,
+        131
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 140
+    }
+  },
+  {
+    "id": 63,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 26,
+    "rtpSeq": 26,
+    "rangeMs": [
+      134,
+      136
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0063-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        134,
+        136
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 145
+    }
+  },
+  {
+    "id": 64,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 26,
+    "rtpSeq": 26,
+    "rangeMs": [
+      134,
+      136
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0064-R1-R.pcm",
+    "sha256": "b2c72abac21e00e0deb2081300af5988a34d028203c04fabb1cd0459ad1f62a1",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        134,
+        136
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 145
+    }
+  },
+  {
+    "id": 65,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 27,
+    "rtpSeq": 27,
+    "rangeMs": [
+      139,
+      141
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0065-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        139,
+        141
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 150
+    }
+  },
+  {
+    "id": 66,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 27,
+    "rtpSeq": 27,
+    "rangeMs": [
+      139,
+      141
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0066-R1-R.pcm",
+    "sha256": "3411c25440899bcd51fa90744e6819cb3025ce0a7040da5156d58e3b210693fb",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        139,
+        141
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 150
+    }
+  },
+  {
+    "id": 67,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 28,
+    "rtpSeq": 28,
+    "rangeMs": [
+      144,
+      146
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0067-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        144,
+        146
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 155
+    }
+  },
+  {
+    "id": 68,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 28,
+    "rtpSeq": 28,
+    "rangeMs": [
+      144,
+      146
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0068-R1-R.pcm",
+    "sha256": "1986353bc9566aef42156b12fb24f583838c67a67a0545c9f1b78634d3722649",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        144,
+        146
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 155
+    }
+  },
+  {
+    "id": 69,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 29,
+    "rtpSeq": 29,
+    "rangeMs": [
+      149,
+      151
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0069-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        149,
+        151
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 160
+    }
+  },
+  {
+    "id": 70,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 29,
+    "rtpSeq": 29,
+    "rangeMs": [
+      149,
+      151
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0070-R1-R.pcm",
+    "sha256": "e53432cdaf79941736cb8d7aee9120f5444bf47ab138f83b73051cd7666e96c9",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        149,
+        151
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 160
+    }
+  },
+  {
+    "id": 71,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 30,
+    "rtpSeq": 30,
+    "rangeMs": [
+      154,
+      156
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0071-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        154,
+        156
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 165
+    }
+  },
+  {
+    "id": 72,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 30,
+    "rtpSeq": 30,
+    "rangeMs": [
+      154,
+      156
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0072-R1-R.pcm",
+    "sha256": "ece96e18edd772d9a612a1c647209f9febda85851627429f37633090a8bf0be9",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        154,
+        156
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 165
+    }
+  },
+  {
+    "id": 73,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 31,
+    "rtpSeq": 31,
+    "rangeMs": [
+      159,
+      161
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0073-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        159,
+        161
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 170
+    }
+  },
+  {
+    "id": 74,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 31,
+    "rtpSeq": 31,
+    "rangeMs": [
+      159,
+      161
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0074-R1-R.pcm",
+    "sha256": "e0a4ab46048789674abfc812c5f5ba10cedd335e530abe8697488ce7d4072ec5",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        159,
+        161
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 170
+    }
+  },
+  {
+    "id": 75,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 32,
+    "rtpSeq": 32,
+    "rangeMs": [
+      164,
+      166
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0075-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        164,
+        166
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 175
+    }
+  },
+  {
+    "id": 76,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 32,
+    "rtpSeq": 32,
+    "rangeMs": [
+      164,
+      166
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0076-R1-R.pcm",
+    "sha256": "20dc0eea843bab9e1fa1bd8471db0158829bb28a24dcbd089c0fef6444deb3bc",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        164,
+        166
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 175
+    }
+  },
+  {
+    "id": 77,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 33,
+    "rtpSeq": 33,
+    "rangeMs": [
+      169,
+      171
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0077-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        169,
+        171
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 180
+    }
+  },
+  {
+    "id": 78,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 33,
+    "rtpSeq": 33,
+    "rangeMs": [
+      169,
+      171
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0078-R1-R.pcm",
+    "sha256": "f512b2c93619cedcf711beefbfd09db83529168568a9c3be2b781c9ff24d3f67",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        169,
+        171
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 180
+    }
+  },
+  {
+    "id": 79,
+    "recordId": "R1",
+    "trackKey": "D|b4|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b4",
+    "seq": 0,
+    "rtpSeq": 0,
+    "rangeMs": [
+      28,
+      32
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0079-R1-D.pcm",
+    "sha256": "b6e521480676899ea17a893c5c75e063bb382cb01e8c25b4347c70284ea9de42",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        28,
+        32
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b4|17",
+        "ready": true,
+        "receipts": 0
+      },
+      "mixScope": null,
+      "decidedAt": 185
+    }
+  },
+  {
+    "id": 80,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 34,
+    "rtpSeq": 34,
+    "rangeMs": [
+      174,
+      176
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0080-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        174,
+        176
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 185
+    }
+  },
+  {
+    "id": 81,
+    "recordId": "R1",
+    "trackKey": "D|b4|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b4",
+    "seq": 1,
+    "rtpSeq": 24,
+    "rangeMs": [
+      33,
+      37
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0081-R1-D.pcm",
+    "sha256": "038a02cc190f271687ce8d278ad97fcae39aacc3d434a505fcba20913a6563f5",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        33,
+        37
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b4|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 185
+    }
+  },
+  {
+    "id": 82,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 34,
+    "rtpSeq": 34,
+    "rangeMs": [
+      174,
+      176
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0082-R1-R.pcm",
+    "sha256": "c71059c139d82b7dfb8ac11cb83c0c12dc1c84faaa59c8d102ff5431917e1ae2",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        174,
+        176
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 185
+    }
+  },
+  {
+    "id": 83,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 35,
+    "rtpSeq": 35,
+    "rangeMs": [
+      179,
+      181
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0083-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        179,
+        181
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 190
+    }
+  },
+  {
+    "id": 84,
+    "recordId": "R1",
+    "trackKey": "D|b4|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b4",
+    "seq": 2,
+    "rtpSeq": 25,
+    "rangeMs": [
+      38,
+      42
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0084-R1-D.pcm",
+    "sha256": "9d9d5f69c45a5fb921512e0e1dc736ad08f65550e7b5e0c26cf7e2e566efb177",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        38,
+        42
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b4|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 190
+    }
+  },
+  {
+    "id": 85,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 35,
+    "rtpSeq": 35,
+    "rangeMs": [
+      179,
+      181
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0085-R1-R.pcm",
+    "sha256": "a59d0440db3e408eb0ab14e435c87227b83cabdf41b08a90af571d50324aedc9",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        179,
+        181
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 190
+    }
+  },
+  {
+    "id": 86,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 36,
+    "rtpSeq": 36,
+    "rangeMs": [
+      184,
+      186
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0086-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        184,
+        186
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 195
+    }
+  },
+  {
+    "id": 87,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 36,
+    "rtpSeq": 36,
+    "rangeMs": [
+      184,
+      186
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0087-R1-R.pcm",
+    "sha256": "c520e3ebeae66266164197507d721937302eb452b5d012562615a8c1d87f593e",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        184,
+        186
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 195
+    }
+  },
+  {
+    "id": 88,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 37,
+    "rtpSeq": 37,
+    "rangeMs": [
+      189,
+      191
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0088-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        189,
+        191
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 200
+    }
+  },
+  {
+    "id": 89,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 37,
+    "rtpSeq": 37,
+    "rangeMs": [
+      189,
+      191
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0089-R1-R.pcm",
+    "sha256": "23ab200058b541ec0a3b223f9b689630f5d47c9125cb90ceb3e46d8f95c7458a",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        189,
+        191
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 200
+    }
+  },
+  {
+    "id": 90,
+    "recordId": "R1",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 0,
+    "rtpSeq": 0,
+    "rangeMs": [
+      183,
+      192
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0090-R1-D.pcm",
+    "sha256": "b6e521480676899ea17a893c5c75e063bb382cb01e8c25b4347c70284ea9de42",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        183,
+        192
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 205
+    }
+  },
+  {
+    "id": 91,
+    "recordId": "R1",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 1,
+    "rtpSeq": 1,
+    "rangeMs": [
+      188,
+      197
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0091-R1-D.pcm",
+    "sha256": "038a02cc190f271687ce8d278ad97fcae39aacc3d434a505fcba20913a6563f5",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        188,
+        197
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 205
+    }
+  },
+  {
+    "id": 92,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 38,
+    "rtpSeq": 38,
+    "rangeMs": [
+      194,
+      196
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0092-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        194,
+        196
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 205
+    }
+  },
+  {
+    "id": 93,
+    "recordId": "R1",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 2,
+    "rtpSeq": 2,
+    "rangeMs": [
+      193,
+      202
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0093-R1-D.pcm",
+    "sha256": "9d9d5f69c45a5fb921512e0e1dc736ad08f65550e7b5e0c26cf7e2e566efb177",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        193,
+        202
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 205
+    }
+  },
+  {
+    "id": 94,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 38,
+    "rtpSeq": 38,
+    "rangeMs": [
+      194,
+      196
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0094-R1-R.pcm",
+    "sha256": "7c561947df2dd299feb2e10b76d0c53949ba92060d07f8d1366d844741f63570",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        194,
+        196
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 205
+    }
+  },
+  {
+    "id": 95,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 39,
+    "rtpSeq": 39,
+    "rangeMs": [
+      199,
+      201
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0095-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        199,
+        201
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 210
+    }
+  },
+  {
+    "id": 96,
+    "recordId": "R1",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 3,
+    "rtpSeq": 3,
+    "rangeMs": [
+      198,
+      207
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0096-R1-D.pcm",
+    "sha256": "0dcbaea53ed146bd2cf20c21b22ba4eaf9e37d4d6017fcf93123092033f3e4b3",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        198,
+        207
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 210
+    }
+  },
+  {
+    "id": 97,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 39,
+    "rtpSeq": 39,
+    "rangeMs": [
+      199,
+      201
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0097-R1-R.pcm",
+    "sha256": "a1add0151dbc3cedd640edcffe729167648600f578c07b3508bf548bb9649827",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        199,
+        201
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 210
+    }
+  },
+  {
+    "id": 98,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 40,
+    "rtpSeq": 40,
+    "rangeMs": [
+      204,
+      206
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0098-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        204,
+        206
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 215
+    }
+  },
+  {
+    "id": 99,
+    "recordId": "R1",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 4,
+    "rtpSeq": 4,
+    "rangeMs": [
+      203,
+      212
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0099-R1-D.pcm",
+    "sha256": "f7d5fd560dac5896b47f50fe5b3a1e3d80766fe67bd8240febfbed67ca76878b",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        203,
+        212
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 215
+    }
+  },
+  {
+    "id": 100,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 40,
+    "rtpSeq": 40,
+    "rangeMs": [
+      204,
+      206
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0100-R1-R.pcm",
+    "sha256": "74f83abaa7727f14f67c9133a483a78f5d59ae5af3f6165e69e0eb4f254d7bbc",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        204,
+        206
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 215
+    }
+  },
+  {
+    "id": 101,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 41,
+    "rtpSeq": 41,
+    "rangeMs": [
+      209,
+      211
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0101-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        209,
+        211
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 220
+    }
+  },
+  {
+    "id": 102,
+    "recordId": "R1",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 5,
+    "rtpSeq": 5,
+    "rangeMs": [
+      208,
+      217
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0102-R1-D.pcm",
+    "sha256": "3f67f7026252e5c993e0d6dc778efb481ec13e7cb82d69dba5a86ef9ca26b918",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        208,
+        217
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 220
+    }
+  },
+  {
+    "id": 103,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 41,
+    "rtpSeq": 41,
+    "rangeMs": [
+      209,
+      211
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0103-R1-R.pcm",
+    "sha256": "c356a1ba7169298a5a43262237266b5eebe9e55e68e646ef2dd066d8075abef0",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        209,
+        211
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 220
+    }
+  },
+  {
+    "id": 104,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 42,
+    "rtpSeq": 42,
+    "rangeMs": [
+      214,
+      216
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0104-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        214,
+        216
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 225
+    }
+  },
+  {
+    "id": 105,
+    "recordId": "R1",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 6,
+    "rtpSeq": 6,
+    "rangeMs": [
+      213,
+      222
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0105-R1-D.pcm",
+    "sha256": "125f8c377acdacd4b71d6e0e71b7a2eacc476f55cd48d1ca9ed804a299c65604",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        213,
+        222
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 225
+    }
+  },
+  {
+    "id": 106,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 42,
+    "rtpSeq": 42,
+    "rangeMs": [
+      214,
+      216
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0106-R1-R.pcm",
+    "sha256": "6530283b3115d214b91e663f5ca16e166c5db4b4ad0f8ccda849674448482320",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        214,
+        216
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 225
+    }
+  },
+  {
+    "id": 107,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 43,
+    "rtpSeq": 43,
+    "rangeMs": [
+      219,
+      221
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0107-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        219,
+        221
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 230
+    }
+  },
+  {
+    "id": 108,
+    "recordId": "R1",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 7,
+    "rtpSeq": 7,
+    "rangeMs": [
+      218,
+      227
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0108-R1-D.pcm",
+    "sha256": "5d40cd177974cce04b5e57b996292d038d70222b22e268a7318bd605ab1771e1",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        218,
+        227
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 230
+    }
+  },
+  {
+    "id": 109,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 43,
+    "rtpSeq": 43,
+    "rangeMs": [
+      219,
+      221
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0109-R1-R.pcm",
+    "sha256": "6a14749512b4620905d98a93e1cced2d5a814f85d99f8e111f25c95c1f805135",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        219,
+        221
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 230
+    }
+  },
+  {
+    "id": 110,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 44,
+    "rtpSeq": 44,
+    "rangeMs": [
+      224,
+      226
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0110-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        224,
+        226
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 235
+    }
+  },
+  {
+    "id": 111,
+    "recordId": "R1",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 8,
+    "rtpSeq": 8,
+    "rangeMs": [
+      223,
+      232
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0111-R1-D.pcm",
+    "sha256": "40f2825e17938767e97bb2833aa6b64b98392c4b20f51c36b64b3412adfb1043",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        223,
+        232
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 235
+    }
+  },
+  {
+    "id": 112,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 44,
+    "rtpSeq": 44,
+    "rangeMs": [
+      224,
+      226
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0112-R1-R.pcm",
+    "sha256": "f4c76343c0cc1de2e2c212bb7f0f11689c7e8e7b18fce237dcaecc2c211040c9",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        224,
+        226
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 235
+    }
+  },
+  {
+    "id": 113,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 45,
+    "rtpSeq": 45,
+    "rangeMs": [
+      229,
+      231
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0113-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        229,
+        231
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 240
+    }
+  },
+  {
+    "id": 114,
+    "recordId": "R1",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 9,
+    "rtpSeq": 9,
+    "rangeMs": [
+      228,
+      237
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0114-R1-D.pcm",
+    "sha256": "1084418330b155296cd729057984df9298b8823e6136fecd78fd858bfa4159a1",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        228,
+        237
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 240
+    }
+  },
+  {
+    "id": 115,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 45,
+    "rtpSeq": 45,
+    "rangeMs": [
+      229,
+      231
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0115-R1-R.pcm",
+    "sha256": "9bb4ddabacd3a777c2714c2175b1c4131a08f0def2990125d7dd08b106172626",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        229,
+        231
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 240
+    }
+  },
+  {
+    "id": 116,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 46,
+    "rtpSeq": 46,
+    "rangeMs": [
+      234,
+      236
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0116-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        234,
+        236
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 245
+    }
+  },
+  {
+    "id": 117,
+    "recordId": "R1",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 10,
+    "rtpSeq": 10,
+    "rangeMs": [
+      233,
+      242
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0117-R1-D.pcm",
+    "sha256": "9d2b378eebcbb039f08c35f4ad7621e47035cb5fffdff8030f07957aa5705f6d",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        233,
+        242
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 245
+    }
+  },
+  {
+    "id": 118,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 46,
+    "rtpSeq": 46,
+    "rangeMs": [
+      234,
+      236
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0118-R1-R.pcm",
+    "sha256": "990c8789b405c13d1316a9ddf3e26f89fb79b5d1b08437166fb788246618640d",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        234,
+        236
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 245
+    }
+  },
+  {
+    "id": 119,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 47,
+    "rtpSeq": 47,
+    "rangeMs": [
+      239,
+      241
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0119-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        239,
+        241
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 250
+    }
+  },
+  {
+    "id": 120,
+    "recordId": "R1",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 11,
+    "rtpSeq": 11,
+    "rangeMs": [
+      238,
+      247
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0120-R1-D.pcm",
+    "sha256": "22e85f8b3f203bfecdcac8ae85528ff46168a9f5d9bc9a6ce97176354384981b",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        238,
+        247
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 250
+    }
+  },
+  {
+    "id": 121,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 47,
+    "rtpSeq": 47,
+    "rangeMs": [
+      239,
+      241
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0121-R1-R.pcm",
+    "sha256": "ce00809297cbb3f02c63fc59c7e0de992dc4c93848ca9eb7c8a120bb6da09aa7",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        239,
+        241
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 250
+    }
+  },
+  {
+    "id": 122,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 48,
+    "rtpSeq": 48,
+    "rangeMs": [
+      244,
+      246
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0122-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        244,
+        246
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 255
+    }
+  },
+  {
+    "id": 123,
+    "recordId": "R1",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 12,
+    "rtpSeq": 12,
+    "rangeMs": [
+      243,
+      252
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0123-R1-D.pcm",
+    "sha256": "f0d8a727c4ccf53a649aa2922ea4c4b08f09377f7f656dd8c1a9d089012216e6",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        243,
+        252
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 255
+    }
+  },
+  {
+    "id": 124,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 48,
+    "rtpSeq": 48,
+    "rangeMs": [
+      244,
+      246
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0124-R1-R.pcm",
+    "sha256": "75693536be081b132d26e96dd080bfaa2a451e7e7abcb6e747e2bf27540f2877",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        244,
+        246
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 255
+    }
+  },
+  {
+    "id": 125,
+    "recordId": "R1",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 49,
+    "rtpSeq": 49,
+    "rangeMs": [
+      249,
+      251
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0125-R1-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        249,
+        251
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 260
+    }
+  },
+  {
+    "id": 126,
+    "recordId": "R1",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 13,
+    "rtpSeq": 13,
+    "rangeMs": [
+      248,
+      257
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0126-R1-D.pcm",
+    "sha256": "438c37d82afb53994ea711708e68e2d60b1bb30d09081670a1342d7fd448e0c3",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        248,
+        257
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 260
+    }
+  },
+  {
+    "id": 127,
+    "recordId": "R1",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 49,
+    "rtpSeq": 49,
+    "rangeMs": [
+      249,
+      251
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0127-R1-R.pcm",
+    "sha256": "e666ed0c13a425ff4035790cddee322254d745fedf782e6cf535884ac15256c4",
+    "basis": {
+      "recordId": "R1",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        249,
+        251
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 260
+    }
+  },
+  {
+    "id": 128,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 58,
+    "rtpSeq": 58,
+    "rangeMs": [
+      294,
+      296
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0128-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        294,
+        296
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 305
+    }
+  },
+  {
+    "id": 129,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 22,
+    "rtpSeq": 22,
+    "rangeMs": [
+      293,
+      302
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0129-R2-D.pcm",
+    "sha256": "c5931627f39a136b28c41836641366c0d0fb1a1a5fa83483e31b00b03c243ddf",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        293,
+        302
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 305
+    }
+  },
+  {
+    "id": 130,
+    "recordId": "R2",
+    "trackKey": "R|r1|13",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r1",
+    "seq": 58,
+    "rtpSeq": 58,
+    "rangeMs": [
+      294,
+      296
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0130-R2-R.pcm",
+    "sha256": "8b46a2b952c749d8ae292f235bbfbb3e218fbea2517888b3c4cc20508909966a",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        294,
+        296
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r1|13",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 305
+    }
+  },
+  {
+    "id": 131,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 59,
+    "rtpSeq": 59,
+    "rangeMs": [
+      299,
+      301
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0131-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        299,
+        301
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 310
+    }
+  },
+  {
+    "id": 132,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 23,
+    "rtpSeq": 23,
+    "rangeMs": [
+      298,
+      307
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0132-R2-D.pcm",
+    "sha256": "b6c7bb1217d84a2b28bd308993dbae9189a311de24a6fefba7ace2ce621ddd7a",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        298,
+        307
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 310
+    }
+  },
+  {
+    "id": 133,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 60,
+    "rtpSeq": 60,
+    "rangeMs": [
+      304,
+      306
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0133-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        304,
+        306
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 315
+    }
+  },
+  {
+    "id": 134,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 24,
+    "rtpSeq": 24,
+    "rangeMs": [
+      303,
+      312
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0134-R2-D.pcm",
+    "sha256": "dc221f76615478362dfce2a94250d5aaffdad1968b36a2753313444f214c5c6f",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        303,
+        312
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 315
+    }
+  },
+  {
+    "id": 135,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 61,
+    "rtpSeq": 61,
+    "rangeMs": [
+      309,
+      311
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0135-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        309,
+        311
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 320
+    }
+  },
+  {
+    "id": 136,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 25,
+    "rtpSeq": 25,
+    "rangeMs": [
+      308,
+      317
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0136-R2-D.pcm",
+    "sha256": "1f68bfb07472a4f5e710772387235a3b6d98efa6b68d4c9ba0e1c3217eb75fc6",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        308,
+        317
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 320
+    }
+  },
+  {
+    "id": 137,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 62,
+    "rtpSeq": 62,
+    "rangeMs": [
+      314,
+      316
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0137-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        314,
+        316
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 325
+    }
+  },
+  {
+    "id": 138,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 26,
+    "rtpSeq": 26,
+    "rangeMs": [
+      313,
+      322
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0138-R2-D.pcm",
+    "sha256": "bc9b1f6330eecdf97b00c323463331e851cf95e02d60f8e99399e88278553798",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        313,
+        322
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 325
+    }
+  },
+  {
+    "id": 139,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 63,
+    "rtpSeq": 63,
+    "rangeMs": [
+      319,
+      321
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0139-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        319,
+        321
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 330
+    }
+  },
+  {
+    "id": 140,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 27,
+    "rtpSeq": 27,
+    "rangeMs": [
+      318,
+      327
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0140-R2-D.pcm",
+    "sha256": "d40d89317710b76d756ba813d0bc9c30e34e9b94454475c9ca72b1c7f40832a9",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        318,
+        327
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 330
+    }
+  },
+  {
+    "id": 141,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 64,
+    "rtpSeq": 64,
+    "rangeMs": [
+      324,
+      326
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0141-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        324,
+        326
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 335
+    }
+  },
+  {
+    "id": 142,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 28,
+    "rtpSeq": 28,
+    "rangeMs": [
+      323,
+      332
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0142-R2-D.pcm",
+    "sha256": "974193383c1ac86cc0396693b16c6cb48a227d8f68086cc3bb741467526b6b42",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        323,
+        332
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 335
+    }
+  },
+  {
+    "id": 143,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 65,
+    "rtpSeq": 65,
+    "rangeMs": [
+      329,
+      331
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0143-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        329,
+        331
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 340
+    }
+  },
+  {
+    "id": 144,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 29,
+    "rtpSeq": 29,
+    "rangeMs": [
+      328,
+      337
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0144-R2-D.pcm",
+    "sha256": "5b675af8edcdea7f1075ddf1515d7523a8617cfbbd05a66e5931d059cd03390f",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        328,
+        337
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 340
+    }
+  },
+  {
+    "id": 145,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 66,
+    "rtpSeq": 66,
+    "rangeMs": [
+      334,
+      336
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0145-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        334,
+        336
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 345
+    }
+  },
+  {
+    "id": 146,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 30,
+    "rtpSeq": 30,
+    "rangeMs": [
+      333,
+      342
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0146-R2-D.pcm",
+    "sha256": "abfc9eddb13ece57fcc03140a0fa6e10c1e7e983ac670ce020c61e0a019408fa",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        333,
+        342
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 345
+    }
+  },
+  {
+    "id": 147,
+    "recordId": "R2",
+    "trackKey": "R|r2|14",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r2",
+    "seq": 0,
+    "rtpSeq": 0,
+    "rangeMs": [
+      319,
+      321
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0147-R2-R.pcm",
+    "sha256": "6430b182177d85a10ca49249677f98669b1003eaee4dbdaab7b507287f9baf47",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        319,
+        321
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r2|14",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 350
+    }
+  },
+  {
+    "id": 148,
+    "recordId": "R2",
+    "trackKey": "R|r2|14",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r2",
+    "seq": 1,
+    "rtpSeq": 1,
+    "rangeMs": [
+      324,
+      326
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0148-R2-R.pcm",
+    "sha256": "3cb292ea9b2bb1e4c3bd2abd9a6f24b14d2cf579029d1256d0a02f59b3dd1616",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        324,
+        326
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r2|14",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 350
+    }
+  },
+  {
+    "id": 149,
+    "recordId": "R2",
+    "trackKey": "R|r2|14",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r2",
+    "seq": 2,
+    "rtpSeq": 2,
+    "rangeMs": [
+      329,
+      331
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0149-R2-R.pcm",
+    "sha256": "c33cac873e16017e84c513166335def9b931abc9cde74b7423e4ec0d8598fec3",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        329,
+        331
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r2|14",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 350
+    }
+  },
+  {
+    "id": 150,
+    "recordId": "R2",
+    "trackKey": "R|r2|14",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r2",
+    "seq": 3,
+    "rtpSeq": 3,
+    "rangeMs": [
+      334,
+      336
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0150-R2-R.pcm",
+    "sha256": "2124623752b30e95f3ee6941f99da6ff63def686d5cf50f0aa05af2d34a27776",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        334,
+        336
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r2|14",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 350
+    }
+  },
+  {
+    "id": 151,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 67,
+    "rtpSeq": 67,
+    "rangeMs": [
+      339,
+      341
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0151-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        339,
+        341
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 350
+    }
+  },
+  {
+    "id": 152,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 31,
+    "rtpSeq": 31,
+    "rangeMs": [
+      338,
+      347
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0152-R2-D.pcm",
+    "sha256": "c6310bb5d890a78f58788c96f5cef2eb5ef85d2af8d61dbaad5ae53e8edf8f61",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        338,
+        347
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 350
+    }
+  },
+  {
+    "id": 153,
+    "recordId": "R2",
+    "trackKey": "R|r2|14",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r2",
+    "seq": 4,
+    "rtpSeq": 4,
+    "rangeMs": [
+      339,
+      341
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0153-R2-R.pcm",
+    "sha256": "b645fcec5b1fd1d64b72f402a26320f17b78939b7fd775814a852b30480824d6",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        339,
+        341
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r2|14",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 350
+    }
+  },
+  {
+    "id": 154,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 68,
+    "rtpSeq": 68,
+    "rangeMs": [
+      344,
+      346
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0154-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        344,
+        346
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 355
+    }
+  },
+  {
+    "id": 155,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 32,
+    "rtpSeq": 32,
+    "rangeMs": [
+      343,
+      352
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0155-R2-D.pcm",
+    "sha256": "ebb4f1add49290ef5dd6cfb04d6d08e26c0a6b4bf7c1d07b3fc98e6141a75d1b",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        343,
+        352
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 355
+    }
+  },
+  {
+    "id": 156,
+    "recordId": "R2",
+    "trackKey": "R|r2|14",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r2",
+    "seq": 5,
+    "rtpSeq": 5,
+    "rangeMs": [
+      344,
+      346
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0156-R2-R.pcm",
+    "sha256": "d9d2852bad41fa562c0a0835c568564b333c333c2296830bc1aeeed38760146b",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        344,
+        346
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r2|14",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 355
+    }
+  },
+  {
+    "id": 157,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 69,
+    "rtpSeq": 69,
+    "rangeMs": [
+      349,
+      351
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0157-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        349,
+        351
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 360
+    }
+  },
+  {
+    "id": 158,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 33,
+    "rtpSeq": 33,
+    "rangeMs": [
+      348,
+      357
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0158-R2-D.pcm",
+    "sha256": "9bc49beae352619c29f075dcce2b228f2894ea5f0a7db9ceacfbae81255e7e40",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        348,
+        357
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 360
+    }
+  },
+  {
+    "id": 159,
+    "recordId": "R2",
+    "trackKey": "R|r2|14",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r2",
+    "seq": 6,
+    "rtpSeq": 6,
+    "rangeMs": [
+      349,
+      351
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0159-R2-R.pcm",
+    "sha256": "bae33c4aebd5c9eb8842243810a039dfe8444b96b9ce015a2b41642d83345d2c",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        349,
+        351
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r2|14",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 360
+    }
+  },
+  {
+    "id": 160,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 70,
+    "rtpSeq": 70,
+    "rangeMs": [
+      354,
+      356
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0160-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        354,
+        356
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 365
+    }
+  },
+  {
+    "id": 161,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 34,
+    "rtpSeq": 34,
+    "rangeMs": [
+      353,
+      362
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0161-R2-D.pcm",
+    "sha256": "1e3896603c628a7246a42c0af6433c2e6122b82d98835324ff351fd0ef7d5f69",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        353,
+        362
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 365
+    }
+  },
+  {
+    "id": 162,
+    "recordId": "R2",
+    "trackKey": "R|r2|14",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r2",
+    "seq": 7,
+    "rtpSeq": 7,
+    "rangeMs": [
+      354,
+      356
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0162-R2-R.pcm",
+    "sha256": "34acf390a48c405e4655847c9bba625f443415c7a04581d59ca804a4ea4cdd28",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        354,
+        356
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r2|14",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 365
+    }
+  },
+  {
+    "id": 163,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 71,
+    "rtpSeq": 71,
+    "rangeMs": [
+      359,
+      361
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0163-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        359,
+        361
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 370
+    }
+  },
+  {
+    "id": 164,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 35,
+    "rtpSeq": 35,
+    "rangeMs": [
+      358,
+      367
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0164-R2-D.pcm",
+    "sha256": "220d8ed46accdf7616d513bf1845c088990f98310e583f001d98dd5a991157a9",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        358,
+        367
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 370
+    }
+  },
+  {
+    "id": 165,
+    "recordId": "R2",
+    "trackKey": "R|r2|14",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r2",
+    "seq": 8,
+    "rtpSeq": 8,
+    "rangeMs": [
+      359,
+      361
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0165-R2-R.pcm",
+    "sha256": "4a5e1b0fa22509e25fba05c1b7e8998c2d081f4461370981e10ca3e57d2a90e2",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        359,
+        361
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r2|14",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 370
+    }
+  },
+  {
+    "id": 166,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 72,
+    "rtpSeq": 72,
+    "rangeMs": [
+      364,
+      366
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0166-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        364,
+        366
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 375
+    }
+  },
+  {
+    "id": 167,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 36,
+    "rtpSeq": 36,
+    "rangeMs": [
+      363,
+      372
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0167-R2-D.pcm",
+    "sha256": "d2b7230fccd1878fc2b000d340245db0864b0f04d58a7d8c6429f34b9d987ef7",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        363,
+        372
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 375
+    }
+  },
+  {
+    "id": 168,
+    "recordId": "R2",
+    "trackKey": "R|r2|14",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r2",
+    "seq": 9,
+    "rtpSeq": 9,
+    "rangeMs": [
+      364,
+      366
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0168-R2-R.pcm",
+    "sha256": "3a59c345810bc4b2e15bc79c85e4954588ffc9ae4714bcd0acbeb4a3d02116b0",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        364,
+        366
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r2|14",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 375
+    }
+  },
+  {
+    "id": 169,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 73,
+    "rtpSeq": 73,
+    "rangeMs": [
+      369,
+      371
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0169-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        369,
+        371
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 380
+    }
+  },
+  {
+    "id": 170,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 37,
+    "rtpSeq": 37,
+    "rangeMs": [
+      368,
+      377
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0170-R2-D.pcm",
+    "sha256": "90d3e0bf01194678c4b02e4917f22f86218ff0f2af0bcecd5750b327bdb04a99",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        368,
+        377
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 380
+    }
+  },
+  {
+    "id": 171,
+    "recordId": "R2",
+    "trackKey": "R|r2|14",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r2",
+    "seq": 10,
+    "rtpSeq": 10,
+    "rangeMs": [
+      369,
+      371
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0171-R2-R.pcm",
+    "sha256": "4535bf0a56c6ede73058d1844eeb2df01c85346d6a4e7c71190b614e57a056d1",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        369,
+        371
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r2|14",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 380
+    }
+  },
+  {
+    "id": 172,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 74,
+    "rtpSeq": 74,
+    "rangeMs": [
+      374,
+      376
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0172-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        374,
+        376
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 385
+    }
+  },
+  {
+    "id": 173,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 38,
+    "rtpSeq": 38,
+    "rangeMs": [
+      373,
+      382
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0173-R2-D.pcm",
+    "sha256": "83a90d0b83edea84be354a7bff74a7bb1cb076df6d77baae9f89078a1fc76ec5",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        373,
+        382
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 385
+    }
+  },
+  {
+    "id": 174,
+    "recordId": "R2",
+    "trackKey": "R|r2|14",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r2",
+    "seq": 11,
+    "rtpSeq": 11,
+    "rangeMs": [
+      374,
+      376
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0174-R2-R.pcm",
+    "sha256": "f1b8e7a38d855a7bd04da6b2a6086bd7bad93dd19466b1674cb80eddb6b6524c",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        374,
+        376
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r2|14",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 385
+    }
+  },
+  {
+    "id": 175,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 75,
+    "rtpSeq": 75,
+    "rangeMs": [
+      379,
+      381
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0175-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        379,
+        381
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 390
+    }
+  },
+  {
+    "id": 176,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 39,
+    "rtpSeq": 39,
+    "rangeMs": [
+      378,
+      387
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0176-R2-D.pcm",
+    "sha256": "bfbc0187aa9f14328ada2657d093e6a29e25cbb2c1444d3082aa0721d1b6daac",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        378,
+        387
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 390
+    }
+  },
+  {
+    "id": 177,
+    "recordId": "R2",
+    "trackKey": "R|r2|14",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r2",
+    "seq": 12,
+    "rtpSeq": 12,
+    "rangeMs": [
+      379,
+      381
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0177-R2-R.pcm",
+    "sha256": "28d439f45b41128addc6f4de5d848ba572dc52a48ce3e5af992556bcb8428ffd",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        379,
+        381
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r2|14",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 390
+    }
+  },
+  {
+    "id": 178,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 76,
+    "rtpSeq": 76,
+    "rangeMs": [
+      384,
+      386
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0178-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        384,
+        386
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 395
+    }
+  },
+  {
+    "id": 179,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 40,
+    "rtpSeq": 40,
+    "rangeMs": [
+      383,
+      392
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0179-R2-D.pcm",
+    "sha256": "dc0bc0b2cdfd022f973d2f8c6d50e61ffb8b91099f3ed696dc6ffc18e5ecc57e",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        383,
+        392
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 395
+    }
+  },
+  {
+    "id": 180,
+    "recordId": "R2",
+    "trackKey": "R|r2|14",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r2",
+    "seq": 13,
+    "rtpSeq": 13,
+    "rangeMs": [
+      384,
+      386
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0180-R2-R.pcm",
+    "sha256": "084ea22970c9c07048665e6c64866dc38e0ba4774a6fe9b4c94d6e5a50a3341e",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        384,
+        386
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r2|14",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 395
+    }
+  },
+  {
+    "id": 181,
+    "recordId": "R2",
+    "trackKey": "D|d1|11",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "d1",
+    "seq": 77,
+    "rtpSeq": 77,
+    "rangeMs": [
+      389,
+      391
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0181-R2-D.pcm",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        389,
+        391
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|d1|11",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 400
+    }
+  },
+  {
+    "id": 182,
+    "recordId": "R2",
+    "trackKey": "D|b5|17",
+    "source": "D",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "b5",
+    "seq": 41,
+    "rtpSeq": 41,
+    "rangeMs": [
+      388,
+      397
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0182-R2-D.pcm",
+    "sha256": "4c7460f427094bfbdf636496988786d520675df29ab71b84ffd3a72633d38058",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "D"
+      ],
+      "rangeMs": [
+        388,
+        397
+      ],
+      "consentSnapshot": {
+        "D": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "D",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "D|b5|17",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 400
+    }
+  },
+  {
+    "id": 183,
+    "recordId": "R2",
+    "trackKey": "R|r2|14",
+    "source": "R",
+    "provenance": "independent",
+    "inputs": null,
+    "boot": "r2",
+    "seq": 14,
+    "rtpSeq": 14,
+    "rangeMs": [
+      389,
+      391
+    ],
+    "sampleCount": 40,
+    "file": "chunk-0183-R2-R.pcm",
+    "sha256": "f718674b34c7c008328d82b1a07c6028da7794723a31b7058c2fbf2d0a0f237c",
+    "basis": {
+      "recordId": "R2",
+      "provenance": "independent",
+      "sources": [
+        "R"
+      ],
+      "rangeMs": [
+        389,
+        391
+      ],
+      "consentSnapshot": {
+        "R": [
+          "live",
+          "caption",
+          "archive"
+        ]
+      },
+      "hardware": [
+        {
+          "source": "R",
+          "actual": null,
+          "indicator": null
+        }
+      ],
+      "gate": {
+        "key": "R|r2|14",
+        "ready": true,
+        "receipts": 1
+      },
+      "mixScope": null,
+      "decidedAt": 400
+    }
+  }
+]

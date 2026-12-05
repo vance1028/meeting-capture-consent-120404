@@ -1,0 +1,4213 @@
+[
+  {
+    "id": 1,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 0,
+    "rangeMs": [
+      4,
+      6
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#1] 来源=D 有效范围ms=4.00~6.00"
+  },
+  {
+    "id": 2,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 0,
+    "rangeMs": [
+      4,
+      6
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#2] 来源=I 有效范围ms=4.00~6.00"
+  },
+  {
+    "id": 3,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 0,
+    "rangeMs": [
+      4,
+      6
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#3] 来源=M0mix 有效范围ms=4.00~6.00"
+  },
+  {
+    "id": 4,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 0,
+    "rangeMs": [
+      4,
+      6
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#4] 来源=R 有效范围ms=4.00~6.00"
+  },
+  {
+    "id": 5,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 1,
+    "rangeMs": [
+      9,
+      11
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#5] 来源=D 有效范围ms=9.00~11.00"
+  },
+  {
+    "id": 6,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 1,
+    "rangeMs": [
+      9,
+      11
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#6] 来源=I 有效范围ms=9.00~11.00"
+  },
+  {
+    "id": 7,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 1,
+    "rangeMs": [
+      9,
+      11
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#7] 来源=M0mix 有效范围ms=9.00~11.00"
+  },
+  {
+    "id": 8,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 1,
+    "rangeMs": [
+      9,
+      11
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#8] 来源=R 有效范围ms=9.00~11.00"
+  },
+  {
+    "id": 9,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 2,
+    "rangeMs": [
+      14,
+      16
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#9] 来源=D 有效范围ms=14.00~16.00"
+  },
+  {
+    "id": 10,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 2,
+    "rangeMs": [
+      14,
+      16
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#10] 来源=I 有效范围ms=14.00~16.00"
+  },
+  {
+    "id": 11,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 2,
+    "rangeMs": [
+      14,
+      16
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#11] 来源=M0mix 有效范围ms=14.00~16.00"
+  },
+  {
+    "id": 12,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 2,
+    "rangeMs": [
+      14,
+      16
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#12] 来源=R 有效范围ms=14.00~16.00"
+  },
+  {
+    "id": 13,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 3,
+    "rangeMs": [
+      19,
+      21
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#13] 来源=D 有效范围ms=19.00~21.00"
+  },
+  {
+    "id": 14,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 3,
+    "rangeMs": [
+      19,
+      21
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#14] 来源=I 有效范围ms=19.00~21.00"
+  },
+  {
+    "id": 15,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 3,
+    "rangeMs": [
+      19,
+      21
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#15] 来源=M0mix 有效范围ms=19.00~21.00"
+  },
+  {
+    "id": 16,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 3,
+    "rangeMs": [
+      19,
+      21
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#16] 来源=R 有效范围ms=19.00~21.00"
+  },
+  {
+    "id": 17,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 4,
+    "rangeMs": [
+      24,
+      26
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#17] 来源=D 有效范围ms=24.00~26.00"
+  },
+  {
+    "id": 18,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 4,
+    "rangeMs": [
+      24,
+      26
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#18] 来源=I 有效范围ms=24.00~26.00"
+  },
+  {
+    "id": 19,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 4,
+    "rangeMs": [
+      24,
+      26
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#19] 来源=M0mix 有效范围ms=24.00~26.00"
+  },
+  {
+    "id": 20,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 4,
+    "rangeMs": [
+      24,
+      26
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#20] 来源=R 有效范围ms=24.00~26.00"
+  },
+  {
+    "id": 21,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 5,
+    "rangeMs": [
+      29,
+      31
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#21] 来源=D 有效范围ms=29.00~31.00"
+  },
+  {
+    "id": 22,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 5,
+    "rangeMs": [
+      29,
+      31
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#22] 来源=I 有效范围ms=29.00~31.00"
+  },
+  {
+    "id": 23,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 5,
+    "rangeMs": [
+      29,
+      31
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#23] 来源=M0mix 有效范围ms=29.00~31.00"
+  },
+  {
+    "id": 24,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 5,
+    "rangeMs": [
+      29,
+      31
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#24] 来源=R 有效范围ms=29.00~31.00"
+  },
+  {
+    "id": 25,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 6,
+    "rangeMs": [
+      34,
+      36
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#25] 来源=D 有效范围ms=34.00~36.00"
+  },
+  {
+    "id": 26,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 6,
+    "rangeMs": [
+      34,
+      36
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#26] 来源=I 有效范围ms=34.00~36.00"
+  },
+  {
+    "id": 27,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 6,
+    "rangeMs": [
+      34,
+      36
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#27] 来源=M0mix 有效范围ms=34.00~36.00"
+  },
+  {
+    "id": 28,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 6,
+    "rangeMs": [
+      34,
+      36
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#28] 来源=R 有效范围ms=34.00~36.00"
+  },
+  {
+    "id": 29,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 7,
+    "rangeMs": [
+      39,
+      41
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#29] 来源=D 有效范围ms=39.00~41.00"
+  },
+  {
+    "id": 30,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 7,
+    "rangeMs": [
+      39,
+      41
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#30] 来源=I 有效范围ms=39.00~41.00"
+  },
+  {
+    "id": 31,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 7,
+    "rangeMs": [
+      39,
+      41
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#31] 来源=M0mix 有效范围ms=39.00~41.00"
+  },
+  {
+    "id": 32,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 7,
+    "rangeMs": [
+      39,
+      41
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#32] 来源=R 有效范围ms=39.00~41.00"
+  },
+  {
+    "id": 33,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 8,
+    "rangeMs": [
+      44,
+      46
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#33] 来源=D 有效范围ms=44.00~46.00"
+  },
+  {
+    "id": 34,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 8,
+    "rangeMs": [
+      44,
+      46
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#34] 来源=I 有效范围ms=44.00~46.00"
+  },
+  {
+    "id": 35,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 8,
+    "rangeMs": [
+      44,
+      46
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#35] 来源=M0mix 有效范围ms=44.00~46.00"
+  },
+  {
+    "id": 36,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 8,
+    "rangeMs": [
+      44,
+      46
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#36] 来源=R 有效范围ms=44.00~46.00"
+  },
+  {
+    "id": 37,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 9,
+    "rangeMs": [
+      49,
+      51
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#37] 来源=D 有效范围ms=49.00~51.00"
+  },
+  {
+    "id": 38,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 9,
+    "rangeMs": [
+      49,
+      51
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#38] 来源=I 有效范围ms=49.00~51.00"
+  },
+  {
+    "id": 39,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 9,
+    "rangeMs": [
+      49,
+      51
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#39] 来源=M0mix 有效范围ms=49.00~51.00"
+  },
+  {
+    "id": 40,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 9,
+    "rangeMs": [
+      49,
+      51
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#40] 来源=R 有效范围ms=49.00~51.00"
+  },
+  {
+    "id": 41,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 10,
+    "rangeMs": [
+      54,
+      56
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#41] 来源=D 有效范围ms=54.00~56.00"
+  },
+  {
+    "id": 42,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 10,
+    "rangeMs": [
+      54,
+      56
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#42] 来源=I 有效范围ms=54.00~56.00"
+  },
+  {
+    "id": 43,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 10,
+    "rangeMs": [
+      54,
+      56
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#43] 来源=M0mix 有效范围ms=54.00~56.00"
+  },
+  {
+    "id": 44,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 10,
+    "rangeMs": [
+      54,
+      56
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#44] 来源=R 有效范围ms=54.00~56.00"
+  },
+  {
+    "id": 45,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 11,
+    "rangeMs": [
+      59,
+      61
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#45] 来源=D 有效范围ms=59.00~61.00"
+  },
+  {
+    "id": 46,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 11,
+    "rangeMs": [
+      59,
+      61
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#46] 来源=I 有效范围ms=59.00~61.00"
+  },
+  {
+    "id": 47,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 11,
+    "rangeMs": [
+      59,
+      61
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#47] 来源=M0mix 有效范围ms=59.00~61.00"
+  },
+  {
+    "id": 48,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 11,
+    "rangeMs": [
+      59,
+      61
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#48] 来源=R 有效范围ms=59.00~61.00"
+  },
+  {
+    "id": 49,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 12,
+    "rangeMs": [
+      64,
+      66
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#49] 来源=D 有效范围ms=64.00~66.00"
+  },
+  {
+    "id": 50,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 12,
+    "rangeMs": [
+      64,
+      66
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#50] 来源=I 有效范围ms=64.00~66.00"
+  },
+  {
+    "id": 51,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 12,
+    "rangeMs": [
+      64,
+      66
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#51] 来源=M0mix 有效范围ms=64.00~66.00"
+  },
+  {
+    "id": 52,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 12,
+    "rangeMs": [
+      64,
+      66
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#52] 来源=R 有效范围ms=64.00~66.00"
+  },
+  {
+    "id": 53,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 13,
+    "rangeMs": [
+      69,
+      71
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#53] 来源=D 有效范围ms=69.00~71.00"
+  },
+  {
+    "id": 54,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 13,
+    "rangeMs": [
+      69,
+      71
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#54] 来源=I 有效范围ms=69.00~71.00"
+  },
+  {
+    "id": 55,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 13,
+    "rangeMs": [
+      69,
+      71
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#55] 来源=M0mix 有效范围ms=69.00~71.00"
+  },
+  {
+    "id": 56,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 13,
+    "rangeMs": [
+      69,
+      71
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#56] 来源=R 有效范围ms=69.00~71.00"
+  },
+  {
+    "id": 57,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 14,
+    "rangeMs": [
+      74,
+      76
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#57] 来源=D 有效范围ms=74.00~76.00"
+  },
+  {
+    "id": 58,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 14,
+    "rangeMs": [
+      74,
+      76
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#58] 来源=I 有效范围ms=74.00~76.00"
+  },
+  {
+    "id": 59,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 14,
+    "rangeMs": [
+      74,
+      76
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#59] 来源=M0mix 有效范围ms=74.00~76.00"
+  },
+  {
+    "id": 60,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 14,
+    "rangeMs": [
+      74,
+      76
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#60] 来源=R 有效范围ms=74.00~76.00"
+  },
+  {
+    "id": 61,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 15,
+    "rangeMs": [
+      79,
+      81
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#61] 来源=D 有效范围ms=79.00~81.00"
+  },
+  {
+    "id": 62,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 15,
+    "rangeMs": [
+      79,
+      81
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#62] 来源=I 有效范围ms=79.00~81.00"
+  },
+  {
+    "id": 63,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 15,
+    "rangeMs": [
+      79,
+      81
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#63] 来源=M0mix 有效范围ms=79.00~81.00"
+  },
+  {
+    "id": 64,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 15,
+    "rangeMs": [
+      79,
+      81
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#64] 来源=R 有效范围ms=79.00~81.00"
+  },
+  {
+    "id": 65,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 16,
+    "rangeMs": [
+      84,
+      86
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#65] 来源=D 有效范围ms=84.00~86.00"
+  },
+  {
+    "id": 66,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 16,
+    "rangeMs": [
+      84,
+      86
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#66] 来源=I 有效范围ms=84.00~86.00"
+  },
+  {
+    "id": 67,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 16,
+    "rangeMs": [
+      84,
+      86
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#67] 来源=M0mix 有效范围ms=84.00~86.00"
+  },
+  {
+    "id": 68,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 16,
+    "rangeMs": [
+      84,
+      86
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#68] 来源=R 有效范围ms=84.00~86.00"
+  },
+  {
+    "id": 69,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 17,
+    "rangeMs": [
+      89,
+      91
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#69] 来源=D 有效范围ms=89.00~91.00"
+  },
+  {
+    "id": 70,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 17,
+    "rangeMs": [
+      89,
+      91
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#70] 来源=I 有效范围ms=89.00~91.00"
+  },
+  {
+    "id": 71,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 17,
+    "rangeMs": [
+      89,
+      91
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#71] 来源=M0mix 有效范围ms=89.00~91.00"
+  },
+  {
+    "id": 72,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 17,
+    "rangeMs": [
+      89,
+      91
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#72] 来源=R 有效范围ms=89.00~91.00"
+  },
+  {
+    "id": 73,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 18,
+    "rangeMs": [
+      94,
+      96
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#73] 来源=D 有效范围ms=94.00~96.00"
+  },
+  {
+    "id": 74,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 18,
+    "rangeMs": [
+      94,
+      96
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#74] 来源=I 有效范围ms=94.00~96.00"
+  },
+  {
+    "id": 75,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 18,
+    "rangeMs": [
+      94,
+      96
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#75] 来源=M0mix 有效范围ms=94.00~96.00"
+  },
+  {
+    "id": 76,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 18,
+    "rangeMs": [
+      94,
+      96
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#76] 来源=R 有效范围ms=94.00~96.00"
+  },
+  {
+    "id": 77,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 19,
+    "rangeMs": [
+      99,
+      101
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#77] 来源=D 有效范围ms=99.00~101.00"
+  },
+  {
+    "id": 78,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 19,
+    "rangeMs": [
+      99,
+      101
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#78] 来源=I 有效范围ms=99.00~101.00"
+  },
+  {
+    "id": 79,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 19,
+    "rangeMs": [
+      99,
+      101
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#79] 来源=M0mix 有效范围ms=99.00~101.00"
+  },
+  {
+    "id": 80,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 19,
+    "rangeMs": [
+      99,
+      101
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#80] 来源=R 有效范围ms=99.00~101.00"
+  },
+  {
+    "id": 81,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 20,
+    "rangeMs": [
+      104,
+      106
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#81] 来源=D 有效范围ms=104.00~106.00"
+  },
+  {
+    "id": 82,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 20,
+    "rangeMs": [
+      104,
+      106
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#82] 来源=I 有效范围ms=104.00~106.00"
+  },
+  {
+    "id": 83,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 20,
+    "rangeMs": [
+      104,
+      106
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#83] 来源=M0mix 有效范围ms=104.00~106.00"
+  },
+  {
+    "id": 84,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 20,
+    "rangeMs": [
+      104,
+      106
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#84] 来源=R 有效范围ms=104.00~106.00"
+  },
+  {
+    "id": 85,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 21,
+    "rangeMs": [
+      109,
+      111
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#85] 来源=D 有效范围ms=109.00~111.00"
+  },
+  {
+    "id": 86,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 21,
+    "rangeMs": [
+      109,
+      111
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#86] 来源=I 有效范围ms=109.00~111.00"
+  },
+  {
+    "id": 87,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 21,
+    "rangeMs": [
+      109,
+      111
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#87] 来源=M0mix 有效范围ms=109.00~111.00"
+  },
+  {
+    "id": 88,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 21,
+    "rangeMs": [
+      109,
+      111
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#88] 来源=R 有效范围ms=109.00~111.00"
+  },
+  {
+    "id": 89,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 22,
+    "rangeMs": [
+      114,
+      116
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#89] 来源=D 有效范围ms=114.00~116.00"
+  },
+  {
+    "id": 90,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 22,
+    "rangeMs": [
+      114,
+      116
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#90] 来源=I 有效范围ms=114.00~116.00"
+  },
+  {
+    "id": 91,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 22,
+    "rangeMs": [
+      114,
+      116
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#91] 来源=M0mix 有效范围ms=114.00~116.00"
+  },
+  {
+    "id": 92,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 22,
+    "rangeMs": [
+      114,
+      116
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#92] 来源=R 有效范围ms=114.00~116.00"
+  },
+  {
+    "id": 93,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 23,
+    "rangeMs": [
+      119,
+      121
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#93] 来源=D 有效范围ms=119.00~121.00"
+  },
+  {
+    "id": 94,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 23,
+    "rangeMs": [
+      119,
+      121
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#94] 来源=I 有效范围ms=119.00~121.00"
+  },
+  {
+    "id": 95,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 23,
+    "rangeMs": [
+      119,
+      121
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#95] 来源=M0mix 有效范围ms=119.00~121.00"
+  },
+  {
+    "id": 96,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 23,
+    "rangeMs": [
+      119,
+      121
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#96] 来源=R 有效范围ms=119.00~121.00"
+  },
+  {
+    "id": 97,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 24,
+    "rangeMs": [
+      124,
+      126
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#97] 来源=D 有效范围ms=124.00~126.00"
+  },
+  {
+    "id": 98,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 24,
+    "rangeMs": [
+      124,
+      126
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#98] 来源=I 有效范围ms=124.00~126.00"
+  },
+  {
+    "id": 99,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 24,
+    "rangeMs": [
+      124,
+      126
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#99] 来源=M0mix 有效范围ms=124.00~126.00"
+  },
+  {
+    "id": 100,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 24,
+    "rangeMs": [
+      124,
+      126
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#100] 来源=R 有效范围ms=124.00~126.00"
+  },
+  {
+    "id": 101,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 25,
+    "rangeMs": [
+      129,
+      131
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#101] 来源=D 有效范围ms=129.00~131.00"
+  },
+  {
+    "id": 102,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 25,
+    "rangeMs": [
+      129,
+      131
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#102] 来源=I 有效范围ms=129.00~131.00"
+  },
+  {
+    "id": 103,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 25,
+    "rangeMs": [
+      129,
+      131
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#103] 来源=M0mix 有效范围ms=129.00~131.00"
+  },
+  {
+    "id": 104,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 25,
+    "rangeMs": [
+      129,
+      131
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#104] 来源=R 有效范围ms=129.00~131.00"
+  },
+  {
+    "id": 105,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 26,
+    "rangeMs": [
+      134,
+      136
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#105] 来源=D 有效范围ms=134.00~136.00"
+  },
+  {
+    "id": 106,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 26,
+    "rangeMs": [
+      134,
+      136
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#106] 来源=I 有效范围ms=134.00~136.00"
+  },
+  {
+    "id": 107,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 26,
+    "rangeMs": [
+      134,
+      136
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#107] 来源=M0mix 有效范围ms=134.00~136.00"
+  },
+  {
+    "id": 108,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 26,
+    "rangeMs": [
+      134,
+      136
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#108] 来源=R 有效范围ms=134.00~136.00"
+  },
+  {
+    "id": 109,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 27,
+    "rangeMs": [
+      139,
+      141
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#109] 来源=D 有效范围ms=139.00~141.00"
+  },
+  {
+    "id": 110,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 27,
+    "rangeMs": [
+      139,
+      141
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#110] 来源=I 有效范围ms=139.00~141.00"
+  },
+  {
+    "id": 111,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 27,
+    "rangeMs": [
+      139,
+      141
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#111] 来源=M0mix 有效范围ms=139.00~141.00"
+  },
+  {
+    "id": 112,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 27,
+    "rangeMs": [
+      139,
+      141
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#112] 来源=R 有效范围ms=139.00~141.00"
+  },
+  {
+    "id": 113,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 28,
+    "rangeMs": [
+      144,
+      146
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#113] 来源=D 有效范围ms=144.00~146.00"
+  },
+  {
+    "id": 114,
+    "source": "I",
+    "provenance": "independent",
+    "seq": 28,
+    "rangeMs": [
+      144,
+      146
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#114] 来源=I 有效范围ms=144.00~146.00"
+  },
+  {
+    "id": 115,
+    "source": "M0mix",
+    "provenance": "mix-unverified",
+    "inputs": [
+      "D",
+      "I"
+    ],
+    "seq": 28,
+    "rangeMs": [
+      144,
+      146
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#115] 来源=M0mix 有效范围ms=144.00~146.00"
+  },
+  {
+    "id": 116,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 28,
+    "rangeMs": [
+      144,
+      146
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#116] 来源=R 有效范围ms=144.00~146.00"
+  },
+  {
+    "id": 117,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 29,
+    "rangeMs": [
+      149,
+      151
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#117] 来源=D 有效范围ms=149.00~151.00"
+  },
+  {
+    "id": 118,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 29,
+    "rangeMs": [
+      149,
+      151
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#118] 来源=R 有效范围ms=149.00~151.00"
+  },
+  {
+    "id": 119,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 30,
+    "rangeMs": [
+      154,
+      156
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#119] 来源=D 有效范围ms=154.00~156.00"
+  },
+  {
+    "id": 120,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 30,
+    "rangeMs": [
+      154,
+      156
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#120] 来源=R 有效范围ms=154.00~156.00"
+  },
+  {
+    "id": 121,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 31,
+    "rangeMs": [
+      159,
+      161
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#121] 来源=D 有效范围ms=159.00~161.00"
+  },
+  {
+    "id": 122,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 31,
+    "rangeMs": [
+      159,
+      161
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#122] 来源=R 有效范围ms=159.00~161.00"
+  },
+  {
+    "id": 123,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 32,
+    "rangeMs": [
+      164,
+      166
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#123] 来源=D 有效范围ms=164.00~166.00"
+  },
+  {
+    "id": 124,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 32,
+    "rangeMs": [
+      164,
+      166
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#124] 来源=R 有效范围ms=164.00~166.00"
+  },
+  {
+    "id": 125,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 33,
+    "rangeMs": [
+      169,
+      171
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#125] 来源=D 有效范围ms=169.00~171.00"
+  },
+  {
+    "id": 126,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 23,
+    "rangeMs": [
+      28,
+      32
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#126] 来源=D 有效范围ms=28.00~32.00"
+  },
+  {
+    "id": 127,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 33,
+    "rangeMs": [
+      169,
+      171
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#127] 来源=R 有效范围ms=169.00~171.00"
+  },
+  {
+    "id": 128,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 34,
+    "rangeMs": [
+      174,
+      176
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#128] 来源=D 有效范围ms=174.00~176.00"
+  },
+  {
+    "id": 129,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 24,
+    "rangeMs": [
+      33,
+      37
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#129] 来源=D 有效范围ms=33.00~37.00"
+  },
+  {
+    "id": 130,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 34,
+    "rangeMs": [
+      174,
+      176
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#130] 来源=R 有效范围ms=174.00~176.00"
+  },
+  {
+    "id": 131,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 35,
+    "rangeMs": [
+      179,
+      181
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#131] 来源=D 有效范围ms=179.00~181.00"
+  },
+  {
+    "id": 132,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 25,
+    "rangeMs": [
+      38,
+      42
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#132] 来源=D 有效范围ms=38.00~42.00"
+  },
+  {
+    "id": 133,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 35,
+    "rangeMs": [
+      179,
+      181
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#133] 来源=R 有效范围ms=179.00~181.00"
+  },
+  {
+    "id": 134,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 36,
+    "rangeMs": [
+      184,
+      186
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#134] 来源=D 有效范围ms=184.00~186.00"
+  },
+  {
+    "id": 135,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 0,
+    "rangeMs": [
+      183,
+      192
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#135] 来源=D 有效范围ms=183.00~192.00"
+  },
+  {
+    "id": 136,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 36,
+    "rangeMs": [
+      184,
+      186
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#136] 来源=R 有效范围ms=184.00~186.00"
+  },
+  {
+    "id": 137,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 37,
+    "rangeMs": [
+      189,
+      191
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#137] 来源=D 有效范围ms=189.00~191.00"
+  },
+  {
+    "id": 138,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 1,
+    "rangeMs": [
+      188,
+      197
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#138] 来源=D 有效范围ms=188.00~197.00"
+  },
+  {
+    "id": 139,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 37,
+    "rangeMs": [
+      189,
+      191
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#139] 来源=R 有效范围ms=189.00~191.00"
+  },
+  {
+    "id": 140,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 38,
+    "rangeMs": [
+      194,
+      196
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#140] 来源=D 有效范围ms=194.00~196.00"
+  },
+  {
+    "id": 141,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 2,
+    "rangeMs": [
+      193,
+      202
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#141] 来源=D 有效范围ms=193.00~202.00"
+  },
+  {
+    "id": 142,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 38,
+    "rangeMs": [
+      194,
+      196
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#142] 来源=R 有效范围ms=194.00~196.00"
+  },
+  {
+    "id": 143,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 39,
+    "rangeMs": [
+      199,
+      201
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#143] 来源=D 有效范围ms=199.00~201.00"
+  },
+  {
+    "id": 144,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 3,
+    "rangeMs": [
+      198,
+      207
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#144] 来源=D 有效范围ms=198.00~207.00"
+  },
+  {
+    "id": 145,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 39,
+    "rangeMs": [
+      199,
+      201
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#145] 来源=R 有效范围ms=199.00~201.00"
+  },
+  {
+    "id": 146,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 40,
+    "rangeMs": [
+      204,
+      206
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#146] 来源=D 有效范围ms=204.00~206.00"
+  },
+  {
+    "id": 147,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 4,
+    "rangeMs": [
+      203,
+      212
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#147] 来源=D 有效范围ms=203.00~212.00"
+  },
+  {
+    "id": 148,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 40,
+    "rangeMs": [
+      204,
+      206
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#148] 来源=R 有效范围ms=204.00~206.00"
+  },
+  {
+    "id": 149,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 41,
+    "rangeMs": [
+      209,
+      211
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#149] 来源=D 有效范围ms=209.00~211.00"
+  },
+  {
+    "id": 150,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 5,
+    "rangeMs": [
+      208,
+      217
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#150] 来源=D 有效范围ms=208.00~217.00"
+  },
+  {
+    "id": 151,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 41,
+    "rangeMs": [
+      209,
+      211
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#151] 来源=R 有效范围ms=209.00~211.00"
+  },
+  {
+    "id": 152,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 42,
+    "rangeMs": [
+      214,
+      216
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#152] 来源=D 有效范围ms=214.00~216.00"
+  },
+  {
+    "id": 153,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 6,
+    "rangeMs": [
+      213,
+      222
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#153] 来源=D 有效范围ms=213.00~222.00"
+  },
+  {
+    "id": 154,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 42,
+    "rangeMs": [
+      214,
+      216
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#154] 来源=R 有效范围ms=214.00~216.00"
+  },
+  {
+    "id": 155,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 43,
+    "rangeMs": [
+      219,
+      221
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#155] 来源=D 有效范围ms=219.00~221.00"
+  },
+  {
+    "id": 156,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 7,
+    "rangeMs": [
+      218,
+      227
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#156] 来源=D 有效范围ms=218.00~227.00"
+  },
+  {
+    "id": 157,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 43,
+    "rangeMs": [
+      219,
+      221
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#157] 来源=R 有效范围ms=219.00~221.00"
+  },
+  {
+    "id": 158,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 44,
+    "rangeMs": [
+      224,
+      226
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#158] 来源=D 有效范围ms=224.00~226.00"
+  },
+  {
+    "id": 159,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 8,
+    "rangeMs": [
+      223,
+      232
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#159] 来源=D 有效范围ms=223.00~232.00"
+  },
+  {
+    "id": 160,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 44,
+    "rangeMs": [
+      224,
+      226
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#160] 来源=R 有效范围ms=224.00~226.00"
+  },
+  {
+    "id": 161,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 45,
+    "rangeMs": [
+      229,
+      231
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#161] 来源=D 有效范围ms=229.00~231.00"
+  },
+  {
+    "id": 162,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 9,
+    "rangeMs": [
+      228,
+      237
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#162] 来源=D 有效范围ms=228.00~237.00"
+  },
+  {
+    "id": 163,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 45,
+    "rangeMs": [
+      229,
+      231
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#163] 来源=R 有效范围ms=229.00~231.00"
+  },
+  {
+    "id": 164,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 46,
+    "rangeMs": [
+      234,
+      236
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#164] 来源=D 有效范围ms=234.00~236.00"
+  },
+  {
+    "id": 165,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 10,
+    "rangeMs": [
+      233,
+      242
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#165] 来源=D 有效范围ms=233.00~242.00"
+  },
+  {
+    "id": 166,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 46,
+    "rangeMs": [
+      234,
+      236
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#166] 来源=R 有效范围ms=234.00~236.00"
+  },
+  {
+    "id": 167,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 47,
+    "rangeMs": [
+      239,
+      241
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#167] 来源=D 有效范围ms=239.00~241.00"
+  },
+  {
+    "id": 168,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 11,
+    "rangeMs": [
+      238,
+      247
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#168] 来源=D 有效范围ms=238.00~247.00"
+  },
+  {
+    "id": 169,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 47,
+    "rangeMs": [
+      239,
+      241
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#169] 来源=R 有效范围ms=239.00~241.00"
+  },
+  {
+    "id": 170,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 48,
+    "rangeMs": [
+      244,
+      246
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#170] 来源=D 有效范围ms=244.00~246.00"
+  },
+  {
+    "id": 171,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 12,
+    "rangeMs": [
+      243,
+      252
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#171] 来源=D 有效范围ms=243.00~252.00"
+  },
+  {
+    "id": 172,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 48,
+    "rangeMs": [
+      244,
+      246
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#172] 来源=R 有效范围ms=244.00~246.00"
+  },
+  {
+    "id": 173,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 49,
+    "rangeMs": [
+      249,
+      251
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#173] 来源=D 有效范围ms=249.00~251.00"
+  },
+  {
+    "id": 174,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 13,
+    "rangeMs": [
+      248,
+      257
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#174] 来源=D 有效范围ms=248.00~257.00"
+  },
+  {
+    "id": 175,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 49,
+    "rangeMs": [
+      249,
+      251
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#175] 来源=R 有效范围ms=249.00~251.00"
+  },
+  {
+    "id": 176,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 50,
+    "rangeMs": [
+      254,
+      256
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#176] 来源=D 有效范围ms=254.00~256.00"
+  },
+  {
+    "id": 177,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 14,
+    "rangeMs": [
+      253,
+      262
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#177] 来源=D 有效范围ms=253.00~262.00"
+  },
+  {
+    "id": 178,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 50,
+    "rangeMs": [
+      254,
+      256
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#178] 来源=R 有效范围ms=254.00~256.00"
+  },
+  {
+    "id": 179,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 51,
+    "rangeMs": [
+      259,
+      261
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#179] 来源=D 有效范围ms=259.00~261.00"
+  },
+  {
+    "id": 180,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 15,
+    "rangeMs": [
+      258,
+      267
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#180] 来源=D 有效范围ms=258.00~267.00"
+  },
+  {
+    "id": 181,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 51,
+    "rangeMs": [
+      259,
+      261
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#181] 来源=R 有效范围ms=259.00~261.00"
+  },
+  {
+    "id": 182,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 52,
+    "rangeMs": [
+      264,
+      266
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#182] 来源=D 有效范围ms=264.00~266.00"
+  },
+  {
+    "id": 183,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 16,
+    "rangeMs": [
+      263,
+      272
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#183] 来源=D 有效范围ms=263.00~272.00"
+  },
+  {
+    "id": 184,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 52,
+    "rangeMs": [
+      264,
+      266
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#184] 来源=R 有效范围ms=264.00~266.00"
+  },
+  {
+    "id": 185,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 53,
+    "rangeMs": [
+      269,
+      271
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#185] 来源=D 有效范围ms=269.00~271.00"
+  },
+  {
+    "id": 186,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 17,
+    "rangeMs": [
+      268,
+      277
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#186] 来源=D 有效范围ms=268.00~277.00"
+  },
+  {
+    "id": 187,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 53,
+    "rangeMs": [
+      269,
+      271
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#187] 来源=R 有效范围ms=269.00~271.00"
+  },
+  {
+    "id": 188,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 54,
+    "rangeMs": [
+      274,
+      276
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#188] 来源=D 有效范围ms=274.00~276.00"
+  },
+  {
+    "id": 189,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 18,
+    "rangeMs": [
+      273,
+      282
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#189] 来源=D 有效范围ms=273.00~282.00"
+  },
+  {
+    "id": 190,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 54,
+    "rangeMs": [
+      274,
+      276
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#190] 来源=R 有效范围ms=274.00~276.00"
+  },
+  {
+    "id": 191,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 55,
+    "rangeMs": [
+      279,
+      281
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#191] 来源=D 有效范围ms=279.00~281.00"
+  },
+  {
+    "id": 192,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 19,
+    "rangeMs": [
+      278,
+      287
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#192] 来源=D 有效范围ms=278.00~287.00"
+  },
+  {
+    "id": 193,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 55,
+    "rangeMs": [
+      279,
+      281
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#193] 来源=R 有效范围ms=279.00~281.00"
+  },
+  {
+    "id": 194,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 56,
+    "rangeMs": [
+      284,
+      286
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#194] 来源=D 有效范围ms=284.00~286.00"
+  },
+  {
+    "id": 195,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 20,
+    "rangeMs": [
+      283,
+      292
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#195] 来源=D 有效范围ms=283.00~292.00"
+  },
+  {
+    "id": 196,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 56,
+    "rangeMs": [
+      284,
+      286
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#196] 来源=R 有效范围ms=284.00~286.00"
+  },
+  {
+    "id": 197,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 57,
+    "rangeMs": [
+      289,
+      291
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#197] 来源=D 有效范围ms=289.00~291.00"
+  },
+  {
+    "id": 198,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 21,
+    "rangeMs": [
+      288,
+      297
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#198] 来源=D 有效范围ms=288.00~297.00"
+  },
+  {
+    "id": 199,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 57,
+    "rangeMs": [
+      289,
+      291
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#199] 来源=R 有效范围ms=289.00~291.00"
+  },
+  {
+    "id": 200,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 58,
+    "rangeMs": [
+      294,
+      296
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#200] 来源=D 有效范围ms=294.00~296.00"
+  },
+  {
+    "id": 201,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 22,
+    "rangeMs": [
+      293,
+      302
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#201] 来源=D 有效范围ms=293.00~302.00"
+  },
+  {
+    "id": 202,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 58,
+    "rangeMs": [
+      294,
+      296
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#202] 来源=R 有效范围ms=294.00~296.00"
+  },
+  {
+    "id": 203,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 59,
+    "rangeMs": [
+      299,
+      301
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#203] 来源=D 有效范围ms=299.00~301.00"
+  },
+  {
+    "id": 204,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 23,
+    "rangeMs": [
+      298,
+      307
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#204] 来源=D 有效范围ms=298.00~307.00"
+  },
+  {
+    "id": 205,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 60,
+    "rangeMs": [
+      304,
+      306
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#205] 来源=D 有效范围ms=304.00~306.00"
+  },
+  {
+    "id": 206,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 24,
+    "rangeMs": [
+      303,
+      312
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#206] 来源=D 有效范围ms=303.00~312.00"
+  },
+  {
+    "id": 207,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 61,
+    "rangeMs": [
+      309,
+      311
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#207] 来源=D 有效范围ms=309.00~311.00"
+  },
+  {
+    "id": 208,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 25,
+    "rangeMs": [
+      308,
+      317
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#208] 来源=D 有效范围ms=308.00~317.00"
+  },
+  {
+    "id": 209,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 62,
+    "rangeMs": [
+      314,
+      316
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#209] 来源=D 有效范围ms=314.00~316.00"
+  },
+  {
+    "id": 210,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 26,
+    "rangeMs": [
+      313,
+      322
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#210] 来源=D 有效范围ms=313.00~322.00"
+  },
+  {
+    "id": 211,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 63,
+    "rangeMs": [
+      319,
+      321
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#211] 来源=D 有效范围ms=319.00~321.00"
+  },
+  {
+    "id": 212,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 27,
+    "rangeMs": [
+      318,
+      327
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#212] 来源=D 有效范围ms=318.00~327.00"
+  },
+  {
+    "id": 213,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 0,
+    "rangeMs": [
+      319,
+      321
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#213] 来源=R 有效范围ms=319.00~321.00"
+  },
+  {
+    "id": 214,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 64,
+    "rangeMs": [
+      324,
+      326
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#214] 来源=D 有效范围ms=324.00~326.00"
+  },
+  {
+    "id": 215,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 28,
+    "rangeMs": [
+      323,
+      332
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#215] 来源=D 有效范围ms=323.00~332.00"
+  },
+  {
+    "id": 216,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 1,
+    "rangeMs": [
+      324,
+      326
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#216] 来源=R 有效范围ms=324.00~326.00"
+  },
+  {
+    "id": 217,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 65,
+    "rangeMs": [
+      329,
+      331
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#217] 来源=D 有效范围ms=329.00~331.00"
+  },
+  {
+    "id": 218,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 29,
+    "rangeMs": [
+      328,
+      337
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#218] 来源=D 有效范围ms=328.00~337.00"
+  },
+  {
+    "id": 219,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 2,
+    "rangeMs": [
+      329,
+      331
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#219] 来源=R 有效范围ms=329.00~331.00"
+  },
+  {
+    "id": 220,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 66,
+    "rangeMs": [
+      334,
+      336
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#220] 来源=D 有效范围ms=334.00~336.00"
+  },
+  {
+    "id": 221,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 30,
+    "rangeMs": [
+      333,
+      342
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#221] 来源=D 有效范围ms=333.00~342.00"
+  },
+  {
+    "id": 222,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 3,
+    "rangeMs": [
+      334,
+      336
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#222] 来源=R 有效范围ms=334.00~336.00"
+  },
+  {
+    "id": 223,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 67,
+    "rangeMs": [
+      339,
+      341
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#223] 来源=D 有效范围ms=339.00~341.00"
+  },
+  {
+    "id": 224,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 31,
+    "rangeMs": [
+      338,
+      347
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#224] 来源=D 有效范围ms=338.00~347.00"
+  },
+  {
+    "id": 225,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 4,
+    "rangeMs": [
+      339,
+      341
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#225] 来源=R 有效范围ms=339.00~341.00"
+  },
+  {
+    "id": 226,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 68,
+    "rangeMs": [
+      344,
+      346
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#226] 来源=D 有效范围ms=344.00~346.00"
+  },
+  {
+    "id": 227,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 32,
+    "rangeMs": [
+      343,
+      352
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#227] 来源=D 有效范围ms=343.00~352.00"
+  },
+  {
+    "id": 228,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 5,
+    "rangeMs": [
+      344,
+      346
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#228] 来源=R 有效范围ms=344.00~346.00"
+  },
+  {
+    "id": 229,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 69,
+    "rangeMs": [
+      349,
+      351
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#229] 来源=D 有效范围ms=349.00~351.00"
+  },
+  {
+    "id": 230,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 33,
+    "rangeMs": [
+      348,
+      357
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#230] 来源=D 有效范围ms=348.00~357.00"
+  },
+  {
+    "id": 231,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 6,
+    "rangeMs": [
+      349,
+      351
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#231] 来源=R 有效范围ms=349.00~351.00"
+  },
+  {
+    "id": 232,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 70,
+    "rangeMs": [
+      354,
+      356
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#232] 来源=D 有效范围ms=354.00~356.00"
+  },
+  {
+    "id": 233,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 34,
+    "rangeMs": [
+      353,
+      362
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#233] 来源=D 有效范围ms=353.00~362.00"
+  },
+  {
+    "id": 234,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 7,
+    "rangeMs": [
+      354,
+      356
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#234] 来源=R 有效范围ms=354.00~356.00"
+  },
+  {
+    "id": 235,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 71,
+    "rangeMs": [
+      359,
+      361
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#235] 来源=D 有效范围ms=359.00~361.00"
+  },
+  {
+    "id": 236,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 35,
+    "rangeMs": [
+      358,
+      367
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#236] 来源=D 有效范围ms=358.00~367.00"
+  },
+  {
+    "id": 237,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 8,
+    "rangeMs": [
+      359,
+      361
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#237] 来源=R 有效范围ms=359.00~361.00"
+  },
+  {
+    "id": 238,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 72,
+    "rangeMs": [
+      364,
+      366
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#238] 来源=D 有效范围ms=364.00~366.00"
+  },
+  {
+    "id": 239,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 36,
+    "rangeMs": [
+      363,
+      372
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#239] 来源=D 有效范围ms=363.00~372.00"
+  },
+  {
+    "id": 240,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 9,
+    "rangeMs": [
+      364,
+      366
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#240] 来源=R 有效范围ms=364.00~366.00"
+  },
+  {
+    "id": 241,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 73,
+    "rangeMs": [
+      369,
+      371
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#241] 来源=D 有效范围ms=369.00~371.00"
+  },
+  {
+    "id": 242,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 37,
+    "rangeMs": [
+      368,
+      377
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#242] 来源=D 有效范围ms=368.00~377.00"
+  },
+  {
+    "id": 243,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 10,
+    "rangeMs": [
+      369,
+      371
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#243] 来源=R 有效范围ms=369.00~371.00"
+  },
+  {
+    "id": 244,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 74,
+    "rangeMs": [
+      374,
+      376
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#244] 来源=D 有效范围ms=374.00~376.00"
+  },
+  {
+    "id": 245,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 38,
+    "rangeMs": [
+      373,
+      382
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#245] 来源=D 有效范围ms=373.00~382.00"
+  },
+  {
+    "id": 246,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 11,
+    "rangeMs": [
+      374,
+      376
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#246] 来源=R 有效范围ms=374.00~376.00"
+  },
+  {
+    "id": 247,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 75,
+    "rangeMs": [
+      379,
+      381
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#247] 来源=D 有效范围ms=379.00~381.00"
+  },
+  {
+    "id": 248,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 39,
+    "rangeMs": [
+      378,
+      387
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#248] 来源=D 有效范围ms=378.00~387.00"
+  },
+  {
+    "id": 249,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 12,
+    "rangeMs": [
+      379,
+      381
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#249] 来源=R 有效范围ms=379.00~381.00"
+  },
+  {
+    "id": 250,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 76,
+    "rangeMs": [
+      384,
+      386
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#250] 来源=D 有效范围ms=384.00~386.00"
+  },
+  {
+    "id": 251,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 40,
+    "rangeMs": [
+      383,
+      392
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#251] 来源=D 有效范围ms=383.00~392.00"
+  },
+  {
+    "id": 252,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 13,
+    "rangeMs": [
+      384,
+      386
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#252] 来源=R 有效范围ms=384.00~386.00"
+  },
+  {
+    "id": 253,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 77,
+    "rangeMs": [
+      389,
+      391
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#253] 来源=D 有效范围ms=389.00~391.00"
+  },
+  {
+    "id": 254,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 41,
+    "rangeMs": [
+      388,
+      397
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#254] 来源=D 有效范围ms=388.00~397.00"
+  },
+  {
+    "id": 255,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 14,
+    "rangeMs": [
+      389,
+      391
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#255] 来源=R 有效范围ms=389.00~391.00"
+  },
+  {
+    "id": 256,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 78,
+    "rangeMs": [
+      394,
+      396
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#256] 来源=D 有效范围ms=394.00~396.00"
+  },
+  {
+    "id": 257,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 42,
+    "rangeMs": [
+      393,
+      402
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#257] 来源=D 有效范围ms=393.00~402.00"
+  },
+  {
+    "id": 258,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 15,
+    "rangeMs": [
+      394,
+      396
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#258] 来源=R 有效范围ms=394.00~396.00"
+  },
+  {
+    "id": 259,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 79,
+    "rangeMs": [
+      399,
+      401
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#259] 来源=D 有效范围ms=399.00~401.00"
+  },
+  {
+    "id": 260,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 43,
+    "rangeMs": [
+      398,
+      407
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#260] 来源=D 有效范围ms=398.00~407.00"
+  },
+  {
+    "id": 261,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 16,
+    "rangeMs": [
+      399,
+      401
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#261] 来源=R 有效范围ms=399.00~401.00"
+  },
+  {
+    "id": 262,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 80,
+    "rangeMs": [
+      404,
+      406
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#262] 来源=D 有效范围ms=404.00~406.00"
+  },
+  {
+    "id": 263,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 44,
+    "rangeMs": [
+      403,
+      412
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#263] 来源=D 有效范围ms=403.00~412.00"
+  },
+  {
+    "id": 264,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 17,
+    "rangeMs": [
+      404,
+      406
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#264] 来源=R 有效范围ms=404.00~406.00"
+  },
+  {
+    "id": 265,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 81,
+    "rangeMs": [
+      409,
+      411
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#265] 来源=D 有效范围ms=409.00~411.00"
+  },
+  {
+    "id": 266,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 45,
+    "rangeMs": [
+      408,
+      417
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#266] 来源=D 有效范围ms=408.00~417.00"
+  },
+  {
+    "id": 267,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 18,
+    "rangeMs": [
+      409,
+      411
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#267] 来源=R 有效范围ms=409.00~411.00"
+  },
+  {
+    "id": 268,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 82,
+    "rangeMs": [
+      414,
+      416
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#268] 来源=D 有效范围ms=414.00~416.00"
+  },
+  {
+    "id": 269,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 46,
+    "rangeMs": [
+      413,
+      422
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#269] 来源=D 有效范围ms=413.00~422.00"
+  },
+  {
+    "id": 270,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 19,
+    "rangeMs": [
+      414,
+      416
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#270] 来源=R 有效范围ms=414.00~416.00"
+  },
+  {
+    "id": 271,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 83,
+    "rangeMs": [
+      419,
+      421
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#271] 来源=D 有效范围ms=419.00~421.00"
+  },
+  {
+    "id": 272,
+    "source": "D",
+    "provenance": "independent",
+    "seq": 47,
+    "rangeMs": [
+      418,
+      427
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#272] 来源=D 有效范围ms=418.00~427.00"
+  },
+  {
+    "id": 273,
+    "source": "R",
+    "provenance": "independent",
+    "seq": 20,
+    "rangeMs": [
+      419,
+      421
+    ],
+    "sampleRange": [
+      0,
+      40
+    ],
+    "text": "[字幕#273] 来源=R 有效范围ms=419.00~421.00"
+  }
+]
